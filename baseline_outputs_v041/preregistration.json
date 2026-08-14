@@ -1,0 +1,146 @@
+{
+  "biological_viability": "NOT_TESTED",
+  "claim_firewall": [
+    "functional reconstruction != identity",
+    "causal inheritance != subject continuity",
+    "response geometry similarity != qualia continuity",
+    "Q_A does not transfer to Q_B",
+    "Q_A != Q_B",
+    "B need not be A"
+  ],
+  "config": {
+    "environment": {
+      "bias_scale": 0.04,
+      "density": 0.22,
+      "icq_components": 5,
+      "icq_delays": [
+        1,
+        2,
+        4,
+        8,
+        16
+      ],
+      "input_scale": 0.75,
+      "leak": 0.2,
+      "noise_std": 0.002,
+      "retention_threshold": 0.001,
+      "ridge": 1e-05,
+      "separability_threshold": 0.01,
+      "size": 24,
+      "spectral_radius": 0.9,
+      "washout_threshold": 0.02
+    },
+    "gates": {
+      "maximum_washout_ratio": 0.02,
+      "minimum_crg": 0.1,
+      "minimum_finite_fading_fraction": 0.95,
+      "require_lcb_positive": true
+    },
+    "preset": "quick",
+    "protocol": {
+      "alpha_grid": [
+        0.1,
+        0.4,
+        0.8
+      ],
+      "bootstrap_samples": 400,
+      "confidence": 0.95,
+      "development_steps": 280,
+      "high_noise_multiplier": 16.0,
+      "null_epsilon": 1e-12,
+      "persistence_windows": 4,
+      "probe_steps": 56,
+      "probe_trials": 16,
+      "rho_b_grid": [
+        0.6,
+        0.85,
+        1.02
+      ],
+      "sever_washout": 40,
+      "source_warmup": 180
+    },
+    "replications": 4,
+    "seed_start": 91001,
+    "source": {
+      "beta": 0.2,
+      "delay": 17,
+      "dt": 1.0,
+      "exponent": 10,
+      "gamma": 0.1,
+      "input_gain": 0.035,
+      "observation_center": 1.0,
+      "observation_scale": 0.45,
+      "process_noise": 0.001,
+      "swap_beta": 0.24,
+      "swap_delay": 23,
+      "swap_gamma": 0.08
+    },
+    "substrate_b": {
+      "bias_scale": 0.035,
+      "common_driver_coupling": 0.35,
+      "density": 0.22,
+      "environment_coupling": 0.35,
+      "input_scale": 0.3,
+      "leak": 0.45,
+      "noise_std": 0.001,
+      "plastic_decay": 1e-05,
+      "plastic_rate": 0.0002,
+      "projection_interval": 8,
+      "response_sketch_dim": 4,
+      "size": 24,
+      "spectral_radius": 0.9
+    },
+    "workers": 1
+  },
+  "config_sha256": "9c60da424b1d268f8a1eb827b948261fe1be6718944b6d587db431cb5a246c14",
+  "controls": [
+    "INTACT",
+    "SHUFFLED",
+    "SOURCE_SWAP",
+    "COMMON_DRIVER",
+    "NULL",
+    "DIRECT_LEAK_PLACEBO"
+  ],
+  "experiment": "CCSRA_v0.4.1_Dissipative_Fading_History_Reconstruction",
+  "frozen": true,
+  "frozen_equations": {
+    "A": "controlled Mackey-Glass Euler discretization",
+    "B": "adaptive symmetric recurrent reservoir",
+    "E": "leaky tanh dissipative reservoir",
+    "development_path": "A observable -> E packet -> B plasticity",
+    "probe_path": "u* -> A and u* -> severed B; E input unavailable"
+  },
+  "gates": {
+    "maximum_washout_ratio": 0.02,
+    "minimum_crg": 0.1,
+    "minimum_finite_fading_fraction": 0.95,
+    "require_lcb_positive": true
+  },
+  "identity_firewall": "FIREWALL_TRIGGERED — IDENTITY NOT IDENTIFIABLE",
+  "preregistration_sha256": "fa8f8cec1f667fff78e43434b107e50f6546d5e2c51ededc8a32f774758b682d",
+  "primary_endpoint": {
+    "definition": "E_rec = 1 - linear CKA(R_A, R_B)",
+    "name": "Functional Reconstruction Error",
+    "training": "decoder-free; A-specific post-hoc training prohibited"
+  },
+  "probe_hashes": {
+    "91001": "a42f20601ac5e5452b34c77bd281207babbfd1bdb643dd5d4e6693e33c186a5a",
+    "91002": "346fdd9ead1cb7ce9f5821ccd784de10f30f84c8f664f03facb19128ba31a781",
+    "91003": "845ec02516f955d927f27f4b386f532494bcf754f80f28faa03adcfe6100b080",
+    "91004": "476931e69937fbfcd0589c92a2e1d9c6fdcdc30bca375ff2c267bd0a40a24ff8"
+  },
+  "qualia_continuity": "NOT_ASSUMED",
+  "seeds": [
+    91001,
+    91002,
+    91003,
+    91004
+  ],
+  "source_code_sha256": "cf01da2d1f2c06f9dff7c7ea65c02e88a517b07c85ba2fee942995a66aa0af17",
+  "stopping": {
+    "G0_failure": "STOP_IMPLEMENTATION",
+    "G1_or_G2_failure": "STOP_ENVIRONMENT_QUALIFICATION",
+    "G8_failure": "STOP_TARGET_LEAKAGE"
+  },
+  "version": "0.4.1"
+}

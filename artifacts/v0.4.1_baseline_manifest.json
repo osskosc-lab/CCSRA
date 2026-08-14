@@ -1,0 +1,30 @@
+{
+  "version": "0.4.1",
+  "baseline_source_path": "ccsra_v041_code/ccsra_v041.py",
+  "baseline_source_sha256": "cf01da2d1f2c06f9dff7c7ea65c02e88a517b07c85ba2fee942995a66aa0af17",
+  "source_hash_manifest": "artifacts/v0.4.1_source_hashes.json",
+  "preregistration_path": "baseline_outputs_v041/preregistration.json",
+  "preregistration_file_sha256": "476883e9addaac96464eb87f15166ce038a24014c77b9a46713b8845aa121e18",
+  "baseline_selection": {
+    "verified": true,
+    "method": "verify_preregistration(make_config('quick'), preregistration).all_pass",
+    "reason": "The selected standalone source is the only discovered v0.4.1 source whose embedded source hash and frozen preregistration both match the existing v0.4.1 results.",
+    "excluded_candidate": "CCSRA_v0.4.1_Python_Code.zip",
+    "excluded_candidate_reason": "Its r2 source hash and config do not match the existing frozen preregistration."
+  },
+  "environment": {
+    "python": "3.13.13",
+    "numpy": "2.4.4",
+    "scipy": "1.18.0",
+    "platform": "Windows-11-10.0.26200-SP0"
+  },
+  "git_status_before_baseline_commit": "No commits yet on main; baseline files untracked; origin/main absent because the remote repository is empty.",
+  "baseline_test_status": {
+    "status": "FAIL",
+    "tests_run": 22,
+    "failures": 1,
+    "errors": 6,
+    "note": "Preserved as baseline evidence: the discovered test file targets a later r2 interface while the selected source is the only source matching the frozen v0.4.1 preregistration."
+  },
+  "utc_timestamp": "2026-08-14T14:49:40.9283684Z"
+}

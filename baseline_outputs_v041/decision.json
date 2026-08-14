@@ -1,0 +1,48 @@
+{
+  "biological_viability": "NOT_TESTED",
+  "claim_ceiling": "A-derived causal history biased the developmental dynamics of a distinct B implementation and supported post-sever functional response reconstruction under the tested synthetic conditions.",
+  "claim_firewall_rules": [
+    "functional reconstruction != identity",
+    "causal inheritance != subject continuity",
+    "response geometry similarity != qualia continuity",
+    "Q_A does not transfer to Q_B",
+    "Q_A != Q_B",
+    "B need not be A"
+  ],
+  "claim_level": "finite A-derived environmental retention (synthetic)",
+  "environment_to_B_during_probe": "OFF",
+  "experiment": "CCSRA_v0.4.1_Dissipative_Fading_History_Reconstruction",
+  "failed_gates": [
+    "G3_primary_reconstruction",
+    "G4_history_specificity",
+    "G5_source_specificity",
+    "G6_common_driver_rejection",
+    "G7_post_sever_persistence",
+    "G9_reconstruction_window"
+  ],
+  "final_decision": "SUPPORT-L1",
+  "gates": {
+    "G0_implementation_integrity": "PASS",
+    "G1_environmental_retention": "PASS",
+    "G2_finite_fading": "PASS",
+    "G3_primary_reconstruction": "FAIL",
+    "G4_history_specificity": "FAIL",
+    "G5_source_specificity": "FAIL",
+    "G6_common_driver_rejection": "FAIL",
+    "G7_post_sever_persistence": "FAIL",
+    "G8_no_posthoc_A_training": "PASS",
+    "G9_reconstruction_window": "EXPLORATORY_FAIL"
+  },
+  "identity_claim": "NOT_IDENTIFIABLE",
+  "identity_firewall_status": "FIREWALL_TRIGGERED — IDENTITY NOT IDENTIFIABLE",
+  "next_experiment": "Address failed preregistered gates without post-hoc threshold changes",
+  "qualia_continuity": "NOT_ASSUMED",
+  "support_L4_architecture_replication": "NOT_TESTED",
+  "survived_gates": [
+    "G0_implementation_integrity",
+    "G1_environmental_retention",
+    "G2_finite_fading",
+    "G8_no_posthoc_A_training"
+  ],
+  "transmission_is_reconstruction": false
+}

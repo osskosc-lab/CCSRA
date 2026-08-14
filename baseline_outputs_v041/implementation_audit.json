@@ -1,0 +1,70 @@
+{
+  "config_sha256": "9c60da424b1d268f8a1eb827b948261fe1be6718944b6d587db431cb5a246c14",
+  "experiment": "CCSRA_v0.4.1_Dissipative_Fading_History_Reconstruction",
+  "failed": [],
+  "items": {
+    "claim_firewall": {
+      "banned_terms_found": [],
+      "status": "PASS"
+    },
+    "control_mismatch": {
+      "evidence": {
+        "matched_initialization_and_noise_streams": true,
+        "matched_trace_shapes": true
+      },
+      "status": "PASS"
+    },
+    "data_leakage": {
+      "evidence": "B development accepts only declared E-state vectors; positive leak placebo is required.",
+      "status": "PASS"
+    },
+    "decoder_refitting_after_freeze": {
+      "evidence": "Primary endpoint is linear CKA and fits no A-target decoder.",
+      "status": "PASS"
+    },
+    "direct_leak_positive_control": {
+      "status": "PASS"
+    },
+    "hidden_source_identifiers": {
+      "evidence": "Model APIs receive numeric dynamics only; source/group IDs are audit metadata.",
+      "status": "PASS"
+    },
+    "metric_saturation": {
+      "dynamic_range": 0.0011453939831633786,
+      "status": "PASS"
+    },
+    "numerical_instability": {
+      "evidence": "All source, reservoir, response, and bootstrap metrics undergo finite checks.",
+      "status": "PASS"
+    },
+    "posthoc_parameter_modification": {
+      "evidence": {
+        "all_pass": true,
+        "config_hash": true,
+        "frozen_flag": true,
+        "preregistration_hash": true,
+        "seed_list": true,
+        "source_code_hash": true
+      },
+      "status": "PASS"
+    },
+    "seed_leakage": {
+      "evidence": {
+        "note": "Seeds select RNG streams and are never concatenated to model inputs.",
+        "seed_in_development_API": false,
+        "seed_in_probe_API": false
+      },
+      "status": "PASS"
+    },
+    "train_test_contamination": {
+      "evidence": {
+        "independent_rng_streams": true,
+        "runtime_probe_hash_matches_freeze": true
+      },
+      "status": "PASS"
+    }
+  },
+  "preregistration_sha256": "fa8f8cec1f667fff78e43434b107e50f6546d5e2c51ededc8a32f774758b682d",
+  "status": "PASS",
+  "warnings": []
+}

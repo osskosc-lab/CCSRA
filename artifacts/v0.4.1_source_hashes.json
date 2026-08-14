@@ -1,0 +1,24 @@
+{
+  "version": "0.4.1",
+  "hash_algorithm": "SHA256",
+  "baseline_source": {
+    "path": "ccsra_v041_code/ccsra_v041.py",
+    "sha256": "cf01da2d1f2c06f9dff7c7ea65c02e88a517b07c85ba2fee942995a66aa0af17"
+  },
+  "source_files": [
+    {
+      "path": "ccsra_v041_code/ccsra_v041.py",
+      "sha256": "cf01da2d1f2c06f9dff7c7ea65c02e88a517b07c85ba2fee942995a66aa0af17"
+    },
+    {
+      "path": "ccsra_v041_code/test_ccsra_v041.py",
+      "sha256": "0f613d5e104c40d11c35daac2cc5009b57f2fb534ad69dde151cd28b04444178"
+    }
+  ],
+  "preregistration": {
+    "path": "baseline_outputs_v041/preregistration.json",
+    "file_sha256": "476883e9addaac96464eb87f15166ce038a24014c77b9a46713b8845aa121e18",
+    "embedded_preregistration_sha256": "fa8f8cec1f667fff78e43434b107e50f6546d5e2c51ededc8a32f774758b682d",
+    "embedded_source_code_sha256": "cf01da2d1f2c06f9dff7c7ea65c02e88a517b07c85ba2fee942995a66aa0af17"
+  }
+}

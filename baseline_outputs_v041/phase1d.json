@@ -1,0 +1,53 @@
+{
+  "interpretation_firewall": "decoder success != CCSRA success",
+  "optional_not_run": [
+    "physics-informed model",
+    "LSTM"
+  ],
+  "phase": "Phase_1D_Secondary_Diagnostics",
+  "primary_endpoint_exclusion": "TARGET_TRAINED_DIAGNOSTICS_EXCLUDED",
+  "records": [
+    {
+      "included_in_primary_endpoint": false,
+      "nvar_nrmse": 0.24636640324112472,
+      "ridge_nrmse": 0.22712031351854742,
+      "seed": 91001,
+      "trained_on_A_targets": true
+    },
+    {
+      "included_in_primary_endpoint": false,
+      "nvar_nrmse": 0.4372670581590956,
+      "ridge_nrmse": 0.3418047975126481,
+      "seed": 91002,
+      "trained_on_A_targets": true
+    },
+    {
+      "included_in_primary_endpoint": false,
+      "nvar_nrmse": 0.36076981045303974,
+      "ridge_nrmse": 0.3063805677032486,
+      "seed": 91003,
+      "trained_on_A_targets": true
+    },
+    {
+      "included_in_primary_endpoint": false,
+      "nvar_nrmse": 0.36566921775076605,
+      "ridge_nrmse": 0.3552706633454269,
+      "seed": 91004,
+      "trained_on_A_targets": true
+    }
+  ],
+  "summary": {
+    "nvar_nrmse": {
+      "lcb": 0.30356810684708224,
+      "mean": 0.35251812240100655,
+      "n": 4,
+      "ucb": 0.40146813795493086
+    },
+    "ridge_nrmse": {
+      "lcb": 0.2557914345170726,
+      "mean": 0.30764408551996775,
+      "n": 4,
+      "ucb": 0.3451712639708428
+    }
+  }
+}

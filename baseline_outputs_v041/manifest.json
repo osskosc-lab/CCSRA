@@ -1,0 +1,78 @@
+{
+  "claim_firewall": [
+    "functional reconstruction != identity",
+    "causal inheritance != subject continuity",
+    "response geometry similarity != qualia continuity",
+    "Q_A does not transfer to Q_B",
+    "Q_A != Q_B",
+    "B need not be A"
+  ],
+  "experiment": "CCSRA_v0.4.1_Dissipative_Fading_History_Reconstruction",
+  "files": [
+    {
+      "bytes": 1927,
+      "path": "decision.json",
+      "sha256": "635a9927c29ad7ce4a3f477f50ac53bcc6567ac41d8ba430aaa28ed2fcb54823"
+    },
+    {
+      "bytes": 2187,
+      "path": "implementation_audit.json",
+      "sha256": "2f3be6c4897dd8589532c6c0b2aee4d97b844ad5e25dc1a18cb4209a2f4f96b8"
+    },
+    {
+      "bytes": 1860,
+      "path": "phase1a.csv",
+      "sha256": "dbac254778821d54a89161bec41cebc762c31890eb139c6495d1ff816df20357"
+    },
+    {
+      "bytes": 5588,
+      "path": "phase1a.json",
+      "sha256": "2f8d84bfd6c64130a0a1e006e72f1907e90e9ba173995bbe011e9cec2cb9b878"
+    },
+    {
+      "bytes": 10371,
+      "path": "phase1b.csv",
+      "sha256": "3d0505b998d1a1b1b130577f981038a8fe38d46f30f22b04c1092aa5e73fcbfe"
+    },
+    {
+      "bytes": 25484,
+      "path": "phase1b.json",
+      "sha256": "e362a110f267c2fa441f5667a2c277e0046c61588caa95e6d44029aa6095254d"
+    },
+    {
+      "bytes": 2821,
+      "path": "phase1c.csv",
+      "sha256": "8caa7a55821cb782add695544b3a75aca6bce1aa21aeb80658dd3b6e5e747f3f"
+    },
+    {
+      "bytes": 9592,
+      "path": "phase1c.json",
+      "sha256": "34e604aa8789b032185751b9a16b9029664ce56d148c8771c5e34252a378f83f"
+    },
+    {
+      "bytes": 307,
+      "path": "phase1d.csv",
+      "sha256": "ffaf7ba2bbacd2b1efe4f5266161b12a9a50cc798e757c97144817fd07a9e9fd"
+    },
+    {
+      "bytes": 1414,
+      "path": "phase1d.json",
+      "sha256": "92f30404a1e97f8ba9025f4ca2383b79396e31554b3d956fd34739c1fbcbcd3b"
+    },
+    {
+      "bytes": 4198,
+      "path": "preregistration.json",
+      "sha256": "476883e9addaac96464eb87f15166ce038a24014c77b9a46713b8845aa121e18"
+    },
+    {
+      "bytes": 786,
+      "path": "reconstruction_window.csv",
+      "sha256": "8cf9688e01cef61f5f4879ccbedef28de308ad6a44dfff8872aa0dceaadc88fd"
+    },
+    {
+      "bytes": 1414,
+      "path": "secondary_diagnostics.json",
+      "sha256": "92f30404a1e97f8ba9025f4ca2383b79396e31554b3d956fd34739c1fbcbcd3b"
+    }
+  ]
+}
