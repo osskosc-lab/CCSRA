@@ -1,0 +1,58 @@
+{
+  "version": "0.4.2",
+  "status": "DEVELOPMENT ONLY",
+  "confirmatory": false,
+  "evidence_for_claim_elevation": false,
+  "baseline_commit": "3f96a5e6cdf31b878211306128810f10dc40141c",
+  "source_commit": "326aa92b263d9da28c6094df59e38c7c433b9612",
+  "baseline_source_sha256": "cf01da2d1f2c06f9dff7c7ea65c02e88a517b07c85ba2fee942995a66aa0af17",
+  "source_sha256": "c57b0b818620ad8f9b2aeeae98f5feb086e3203896b3901a9ea584f017fe2a3f",
+  "runner_sha256": "a26e4e7e32a7bcb4d9cd42a92417f550c0e688e60ba7bbc43e8aa37b94de0c19",
+  "configuration_preset": "development",
+  "parameter_grid": {
+    "plastic_rate": [0.0, 0.00005, 0.0001, 0.0002, 0.0005, 0.001],
+    "environment_coupling": [0.0, 0.15, 0.35, 0.55, 0.75]
+  },
+  "seed_cohorts": {
+    "D1": [62001, 62002, 62003, 62004, 62005, 62006, 62007, 62008, 62009, 62010, 62011, 62012],
+    "D2": [63001, 63002, 63003, 63004, 63005, 63006, 63007, 63008, 63009, 63010, 63011, 63012, 63013, 63014, 63015, 63016, 63017, 63018, 63019, 63020, 63021, 63022, 63023, 63024, 63025, 63026, 63027, 63028, 63029, 63030, 63031, 63032, 63033, 63034, 63035, 63036, 63037, 63038, 63039, 63040],
+    "confirmatory": [64001, 64002, 64003, 64004, 64005, 64006, 64007, 64008, 64009, 64010, 64011, 64012, 64013, 64014, 64015, 64016, 64017, 64018, 64019, 64020, 64021, 64022, 64023, 64024, 64025, 64026, 64027, 64028, 64029, 64030, 64031, 64032, 64033, 64034, 64035, 64036, 64037, 64038, 64039, 64040]
+  },
+  "seed_disjointness_required": true,
+  "conditions": [
+    "INTACT",
+    "SHUFFLED",
+    "SOURCE_SWAP",
+    "COMMON_DRIVER",
+    "NULL",
+    "PLASTICITY_ABLATION",
+    "ENVIRONMENT_PATHWAY_SEVERED"
+  ],
+  "primary_reconstruction_metric": "decoder-free 1 - linear CKA response-geometry error",
+  "target_trained_decoder_is_primary": false,
+  "ranking": {
+    "seed_score": "min(CRG_INTACT, CRG_INTACT-CRG_PLASTICITY_ABLATION, CRG_INTACT-CRG_ENVIRONMENT_PATHWAY_SEVERED)",
+    "location_statistic": "arithmetic mean across frozen fresh seeds",
+    "direction": "descending",
+    "D1_top_k": 3,
+    "tie_break": ["lower plastic_rate", "lower environment_coupling"]
+  },
+  "bootstrap": {
+    "method": "percentile bootstrap",
+    "confidence": 0.95,
+    "lower_quantile": 0.025,
+    "upper_quantile": 0.975
+  },
+  "noise_policy": {
+    "primary": "PAIRED_COMMON_RANDOM_NUMBERS",
+    "secondary": "INDEPENDENT_BY_CONDITION",
+    "secondary_implemented": false,
+    "secondary_may_determine_primary_gates": false
+  },
+  "G8": "LCB95[CRG_INTACT - CRG_PLASTICITY_ABLATION] > 0",
+  "G9": "LCB95[CRG_INTACT - CRG_ENVIRONMENT_PATHWAY_SEVERED] > 0",
+  "parameter_grid_change_after_D1_start": "PROHIBITED",
+  "threshold_retuning_after_results": "PROHIBITED",
+  "automatic_claim_elevation": false,
+  "created_utc": "2026-08-14T15:10:00Z"
+}
