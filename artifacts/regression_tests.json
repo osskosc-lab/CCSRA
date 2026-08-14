@@ -1,0 +1,17 @@
+{
+  "version": "0.4.2",
+  "status": "PASS",
+  "command": "python -m unittest discover -s tests -v",
+  "tests_run": 12,
+  "failures": 0,
+  "errors": 0,
+  "quick_preset": {
+    "status": "completed",
+    "scientific_decision": "SUPPORT_RETENTION_ONLY",
+    "G1": "PASS",
+    "G2": "PASS",
+    "G3_to_G9": "FAIL",
+    "interpretation": "Expected scientific null-like result, not an implementation failure"
+  }
+}
+
