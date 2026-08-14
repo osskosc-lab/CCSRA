@@ -5,12 +5,12 @@
       "sha256": "c38e245f68d31bc66b21b2f915c0c11a8cea7504c7d23f53e71a9c23f89de557"
     },
     "CHANGELOG.md": {
-      "bytes": 1124,
-      "sha256": "c3259221c625e32adcf14e34d2b43d281c7250d327b40b547c7706f9bc2cc914"
+      "bytes": 1123,
+      "sha256": "e9d6e7376e93bb61e08d39344913bea357ad557732a45f93aa086bf8dbe26bbe"
     },
     "README.md": {
-      "bytes": 1546,
-      "sha256": "3c510e4ccf50df0838b67ba7fe4677e64cb89eb6b547e534764f48489bd0fb95"
+      "bytes": 1545,
+      "sha256": "5c69d1c8a47a90c19886f3aa2b4abbbbd57d7daafba607cfc48271031b0a0998"
     },
     "artifacts/decision.json": {
       "bytes": 895,
@@ -29,8 +29,8 @@
       "sha256": "8fdcf110ac394ffef4533acbd6f52ba354f44075609f4f507e70f07d7f7f37dd"
     },
     "artifacts/regression_tests.json": {
-      "bytes": 410,
-      "sha256": "26c5cf5f52d323f2ea71cc7c5fcfb9ad50e0153bb1c992d3448b0ce3d9fe0303"
+      "bytes": 409,
+      "sha256": "f20087329ab7fdb036b2bed5e3f9bb9d30c53888d110db50529dcbe2c47dfdb3"
     },
     "artifacts/v0.4.1_baseline_manifest.json": {
       "bytes": 1552,
@@ -53,8 +53,8 @@
       "sha256": "7d03c14a0c8126a3f0e1888b7a895cbd124c6d815fa12d088a5ca45ac9f1d25d"
     },
     "pyproject.toml": {
-      "bytes": 433,
-      "sha256": "85ecf10bdcdc2e84a12e0135d822bf413a4c9dc1233191e7d28ab07ce5a22ced"
+      "bytes": 432,
+      "sha256": "aea821717525de93ebd29ff722709c5e4ff81736a1461ef16ceb1bd0b623f4aa"
     },
     "reports/CCSRA_v0.4.2_experiment_report.md": {
       "bytes": 8054,
@@ -101,12 +101,12 @@
       "sha256": "140865c86d10f0739fc42a0c08b879266e82d783773fb5a0f3c11d03eb15a4db"
     },
     "src/ccsra/__init__.py": {
-      "bytes": 95,
-      "sha256": "79d2cdd60b8b030d4677a88fa472f4b806631af0d0b5d14572f16df4cfa7f38f"
+      "bytes": 94,
+      "sha256": "8172fd55b79841dc35e2976d8de0acff572fc71f7f8e45ddf81a2b12fe424e34"
     },
     "src/ccsra/__main__.py": {
-      "bytes": 88,
-      "sha256": "e8bbd33e20c0207edd23e5a95238f045b785ac97eeb78bade85e1dd3d66b629e"
+      "bytes": 87,
+      "sha256": "96e419849968308dac572de1b54587e5213bb43ad1d0468eede7cd5b3c28b878"
     },
     "src/ccsra/experiment.py": {
       "bytes": 90399,

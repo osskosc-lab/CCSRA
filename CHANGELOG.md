@@ -17,4 +17,3 @@
 ## 0.4.1
 
 - Imported unchanged local baseline source and existing experiment outputs into the initially empty GitHub repository.
-

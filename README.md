@@ -28,4 +28,3 @@ Do not rerun the confirmatory cohort as new evidence. Its seeds, source, paramet
 ## Claim boundary
 
 Development performance is not confirmatory evidence. Retention is not reconstruction. Even if all gates had passed, the code would only mark the result eligible for human claim review; it would not automatically elevate the claim ceiling.
-
