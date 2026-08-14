@@ -1,0 +1,14 @@
+{
+  "baseline_source_sha256": "cf01da2d1f2c06f9dff7c7ea65c02e88a517b07c85ba2fee942995a66aa0af17",
+  "confirmatory_preregistration_sha256": "58a2d15e81df3b4723472424f0c42041237b798c65c5ecbbfc8e690273c5a709",
+  "development_preregistration_sha256": "16adbf41150812af84275fe52a9cdde08c11a327b23cb3b06cb9536184fb7384",
+  "parameter_freeze_sha256": "63d3e9333f8f0f8ae8e61304953ddb7e44c8f59b707b126ad3eb0bffec30c2f2",
+  "results/confirmatory_seed_level.csv": "d699a5c45b855d357b3b7cc2a2b2d8a266e3ffd0ec51e1286f3c76675320df54",
+  "results/confirmatory_summary.json": "88e60dcdc4d2200c34f9c9ffe3a70085b380f4a3102b78aa0813a15b8156476a",
+  "results/development_d1.csv": "c2fa26f7a4ce3bfb904f08ee47b80f2e3e2f3b91d838a46267a79cfa5d0d189a",
+  "results/development_d1_summary.json": "63ea90da21a0c81093e3fadac010f08e79bf3c203a1ad610bc0a00d66b810c90",
+  "results/development_d2.csv": "f7c1887745cf4c8f6eff5a1405b800e260f84ef9d525238ec05d4e5dc98cac40",
+  "results/development_d2_summary.json": "3ad8c43e1185dd2b7b4c464357b239d97a07f3f1a9c453ae993a072a3e686857",
+  "results/stress14_15_results.csv": "605a5f92208290e15fa916247e16fbc549ca4cb3625542ca9510a507c1dccf48",
+  "source_sha256": "c57b0b818620ad8f9b2aeeae98f5feb086e3203896b3901a9ea584f017fe2a3f"
+}

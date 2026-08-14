@@ -1,0 +1,23 @@
+{
+  "G1": "PASS",
+  "G2": "PASS",
+  "G3": "FAIL",
+  "G4": "FAIL",
+  "G5": "FAIL",
+  "G6": "FAIL",
+  "G7": "FAIL",
+  "G8": "FAIL",
+  "G9": "FAIL",
+  "baseline_hash": "cf01da2d1f2c06f9dff7c7ea65c02e88a517b07c85ba2fee942995a66aa0af17",
+  "claim_firewall_pass": true,
+  "confirmatory_seeds_disjoint": true,
+  "decision": "SUPPORT_RETENTION_ONLY",
+  "development_seeds_disjoint": true,
+  "maximum_permissible_claim": "environmental historical retention observed; causal reconstruction not established",
+  "noise_policy": "PAIRED_COMMON_RANDOM_NUMBERS",
+  "numerical_failures": 0,
+  "parameter_freeze_hash": "63d3e9333f8f0f8ae8e61304953ddb7e44c8f59b707b126ad3eb0bffec30c2f2",
+  "preregistration_hash": "58a2d15e81df3b4723472424f0c42041237b798c65c5ecbbfc8e690273c5a709",
+  "source_hash": "c57b0b818620ad8f9b2aeeae98f5feb086e3203896b3901a9ea584f017fe2a3f",
+  "version": "0.4.2"
+}

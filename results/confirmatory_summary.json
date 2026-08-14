@@ -1,0 +1,413 @@
+{
+  "automatic_decision": {
+    "biological_viability": "NOT_TESTED",
+    "claim_ceiling": "A-derived causal history biased the developmental dynamics of a distinct B implementation and supported post-sever functional response reconstruction under the tested synthetic conditions.",
+    "claim_firewall_rules": [
+      "functional reconstruction != identity",
+      "causal inheritance != subject continuity",
+      "response geometry similarity != qualia continuity",
+      "Q_A does not transfer to Q_B",
+      "Q_A != Q_B",
+      "B need not be A"
+    ],
+    "claim_level": "environmental historical retention observed; causal reconstruction not established",
+    "environment_to_B_during_probe": "OFF",
+    "experiment": "CCSRA_v0.4.2_Dissipative_Fading_History_Reconstruction",
+    "failed_gates": [
+      "G3_primary_reconstruction",
+      "G4_history_specificity",
+      "G5_source_specificity",
+      "G6_common_driver_rejection",
+      "G7_post_sever_persistence",
+      "G8_plasticity_necessity",
+      "G9_environment_pathway_necessity"
+    ],
+    "final_decision": "SUPPORT_RETENTION_ONLY",
+    "gates": {
+      "G0_implementation_integrity": "PASS",
+      "G1_environmental_retention": "PASS",
+      "G2_finite_fading": "PASS",
+      "G3_primary_reconstruction": "FAIL",
+      "G4_history_specificity": "FAIL",
+      "G5_source_specificity": "FAIL",
+      "G6_common_driver_rejection": "FAIL",
+      "G7_post_sever_persistence": "FAIL",
+      "G8_plasticity_necessity": "FAIL",
+      "G9_environment_pathway_necessity": "FAIL"
+    },
+    "identity_claim": "NOT_IDENTIFIABLE",
+    "identity_firewall_status": "FIREWALL_TRIGGERED — IDENTITY NOT IDENTIFIABLE",
+    "implementation_integrity": "PASS",
+    "next_experiment": "Address failed preregistered gates without post-hoc threshold changes",
+    "qualia_continuity": "NOT_ASSUMED",
+    "support_L4_architecture_replication": "NOT_TESTED",
+    "survived_gates": [
+      "G1_environmental_retention",
+      "G2_finite_fading",
+      "G0_implementation_integrity"
+    ],
+    "transmission_is_reconstruction": false
+  },
+  "errors": {
+    "COMMON_DRIVER": {
+      "lcb": 0.6812775847534928,
+      "lower_quantile": 0.025000000000000022,
+      "mean": 0.6936514274760432,
+      "n": 40,
+      "ucb": 0.7062988670008677,
+      "upper_quantile": 0.975
+    },
+    "ENVIRONMENT_PATHWAY_SEVERED": {
+      "lcb": 0.680437566148902,
+      "lower_quantile": 0.025000000000000022,
+      "mean": 0.6936514536823497,
+      "n": 40,
+      "ucb": 0.7058360660653116,
+      "upper_quantile": 0.975
+    },
+    "INTACT": {
+      "lcb": 0.6808459320694957,
+      "lower_quantile": 0.025000000000000022,
+      "mean": 0.6936514536823497,
+      "n": 40,
+      "ucb": 0.7058060096650294,
+      "upper_quantile": 0.975
+    },
+    "NULL": {
+      "lcb": 0.6811436130301174,
+      "lower_quantile": 0.025000000000000022,
+      "mean": 0.6936514536823497,
+      "n": 40,
+      "ucb": 0.7059019389749462,
+      "upper_quantile": 0.975
+    },
+    "PLASTICITY_ABLATION": {
+      "lcb": 0.6814777046048567,
+      "lower_quantile": 0.025000000000000022,
+      "mean": 0.6936514536823497,
+      "n": 40,
+      "ucb": 0.705902014057354,
+      "upper_quantile": 0.975
+    },
+    "SHUFFLED": {
+      "lcb": 0.6812911616712359,
+      "lower_quantile": 0.025000000000000022,
+      "mean": 0.6936514536823497,
+      "n": 40,
+      "ucb": 0.7055481078904088,
+      "upper_quantile": 0.975
+    },
+    "SOURCE_SWAP": {
+      "lcb": 0.6808938561176355,
+      "lower_quantile": 0.025000000000000022,
+      "mean": 0.6936514536823497,
+      "n": 40,
+      "ucb": 0.7058858145819585,
+      "upper_quantile": 0.975
+    }
+  },
+  "gates": {
+    "G0_implementation_integrity": "PASS",
+    "G1_environmental_retention": "PASS",
+    "G2_finite_fading": "PASS",
+    "G3_primary_reconstruction": "FAIL",
+    "G4_history_specificity": "FAIL",
+    "G5_source_specificity": "FAIL",
+    "G6_common_driver_rejection": "FAIL",
+    "G7_post_sever_persistence": "FAIL",
+    "G8_plasticity_necessity": "FAIL",
+    "G9_environment_pathway_necessity": "FAIL"
+  },
+  "implementation_audit": {
+    "config_sha256": "b25c06632b494cf26240768202ef1615f679b533a4755ec39d56d65da0d32b9e",
+    "experiment": "CCSRA_v0.4.2_Dissipative_Fading_History_Reconstruction",
+    "failed": [],
+    "items": {
+      "claim_firewall": {
+        "banned_terms_found": [],
+        "status": "PASS"
+      },
+      "control_mismatch": {
+        "evidence": {
+          "matched_initialization_and_noise_streams": true,
+          "matched_trace_shapes": true
+        },
+        "status": "PASS"
+      },
+      "data_leakage": {
+        "evidence": "B development accepts only declared E-state vectors; positive leak placebo is required.",
+        "status": "PASS"
+      },
+      "decoder_refitting_after_freeze": {
+        "evidence": "Primary endpoint is linear CKA and fits no A-target decoder.",
+        "status": "PASS"
+      },
+      "direct_leak_positive_control": {
+        "status": "PASS"
+      },
+      "hidden_source_identifiers": {
+        "evidence": "Model APIs receive numeric dynamics only; source/group IDs are audit metadata.",
+        "status": "PASS"
+      },
+      "metric_saturation": {
+        "dynamic_range": 2.6206306458220752e-08,
+        "status": "WARN"
+      },
+      "numerical_instability": {
+        "evidence": "All source, reservoir, response, and bootstrap metrics undergo finite checks.",
+        "status": "PASS"
+      },
+      "posthoc_parameter_modification": {
+        "evidence": {
+          "all_pass": true,
+          "config_hash": true,
+          "frozen_flag": true,
+          "preregistration_hash": true,
+          "seed_list": true,
+          "source_code_hash": true
+        },
+        "status": "PASS"
+      },
+      "seed_leakage": {
+        "evidence": {
+          "note": "Seeds select RNG streams and are never concatenated to model inputs.",
+          "seed_in_development_API": false,
+          "seed_in_probe_API": false
+        },
+        "status": "PASS"
+      },
+      "train_test_contamination": {
+        "evidence": {
+          "independent_rng_streams": true,
+          "runtime_probe_hash_matches_freeze": true
+        },
+        "status": "PASS"
+      }
+    },
+    "preregistration_sha256": "366bec84f4a4be689eb5a9f8ecc3a0465b354279492d289dc388e614af8c2e44",
+    "status": "PASS_WITH_WARNINGS",
+    "warnings": [
+      "metric_saturation"
+    ]
+  },
+  "negative_controls": {
+    "COMMON_DRIVER": {
+      "lcb": 0.6812775847534928,
+      "lower_quantile": 0.025000000000000022,
+      "mean": 0.6936514274760432,
+      "n": 40,
+      "ucb": 0.7062988670008677,
+      "upper_quantile": 0.975
+    },
+    "ENVIRONMENT_PATHWAY_SEVERED": {
+      "lcb": 0.680437566148902,
+      "lower_quantile": 0.025000000000000022,
+      "mean": 0.6936514536823497,
+      "n": 40,
+      "ucb": 0.7058360660653116,
+      "upper_quantile": 0.975
+    },
+    "NULL": {
+      "lcb": 0.6811436130301174,
+      "lower_quantile": 0.025000000000000022,
+      "mean": 0.6936514536823497,
+      "n": 40,
+      "ucb": 0.7059019389749462,
+      "upper_quantile": 0.975
+    },
+    "PLASTICITY_ABLATION": {
+      "lcb": 0.6814777046048567,
+      "lower_quantile": 0.025000000000000022,
+      "mean": 0.6936514536823497,
+      "n": 40,
+      "ucb": 0.705902014057354,
+      "upper_quantile": 0.975
+    },
+    "SHUFFLED": {
+      "lcb": 0.6812911616712359,
+      "lower_quantile": 0.025000000000000022,
+      "mean": 0.6936514536823497,
+      "n": 40,
+      "ucb": 0.7055481078904088,
+      "upper_quantile": 0.975
+    },
+    "SOURCE_SWAP": {
+      "lcb": 0.6808938561176355,
+      "lower_quantile": 0.025000000000000022,
+      "mean": 0.6936514536823497,
+      "n": 40,
+      "ucb": 0.7058858145819585,
+      "upper_quantile": 0.975
+    }
+  },
+  "noise_policy": "PAIRED_COMMON_RANDOM_NUMBERS",
+  "numerical_failures": 0,
+  "phase1a_summary": {
+    "finite_fading_fraction": 1.0,
+    "icq_by_preregistered_delay": {
+      "1": {
+        "lcb": 2.839253671822273,
+        "lower_quantile": 0.025000000000000022,
+        "mean": 2.911335114352884,
+        "n": 40,
+        "ucb": 2.9827411000098665,
+        "upper_quantile": 0.975
+      },
+      "16": {
+        "lcb": 1.2720735723245586,
+        "lower_quantile": 0.025000000000000022,
+        "mean": 1.3174834077021642,
+        "n": 40,
+        "ucb": 1.3635990722182505,
+        "upper_quantile": 0.975
+      },
+      "2": {
+        "lcb": 2.8280506842899675,
+        "lower_quantile": 0.025000000000000022,
+        "mean": 2.8681951414451214,
+        "n": 40,
+        "ucb": 2.908633894567782,
+        "upper_quantile": 0.975
+      },
+      "32": {
+        "lcb": 0.5931536841618074,
+        "lower_quantile": 0.025000000000000022,
+        "mean": 0.6378768794741061,
+        "n": 40,
+        "ucb": 0.682511601692678,
+        "upper_quantile": 0.975
+      },
+      "4": {
+        "lcb": 2.049542630730389,
+        "lower_quantile": 0.025000000000000022,
+        "mean": 2.0842813334336996,
+        "n": 40,
+        "ucb": 2.119285691829236,
+        "upper_quantile": 0.975
+      },
+      "64": {
+        "lcb": 0.06103888164868874,
+        "lower_quantile": 0.025000000000000022,
+        "mean": 0.07951745402703614,
+        "n": 40,
+        "ucb": 0.09896017942080007,
+        "upper_quantile": 0.975
+      },
+      "8": {
+        "lcb": 2.016915840292446,
+        "lower_quantile": 0.025000000000000022,
+        "mean": 2.0749834105450016,
+        "n": 40,
+        "ucb": 2.133688623028872,
+        "upper_quantile": 0.975
+      }
+    },
+    "icq_causal": {
+      "lcb": 1.6738694395143803,
+      "lower_quantile": 0.025000000000000022,
+      "mean": 1.7078914466802082,
+      "n": 40,
+      "ucb": 1.7425411978406562,
+      "upper_quantile": 0.975
+    },
+    "input_separability_fraction": 1.0,
+    "minimum_environment_separability_fraction": 0.95,
+    "noise_policy": "PAIRED_COMMON_RANDOM_NUMBERS",
+    "operational_icq": {
+      "lcb": 1.6767482404617162,
+      "lower_quantile": 0.025000000000000022,
+      "mean": 1.7105246772828593,
+      "n": 40,
+      "ucb": 1.7444111198310965,
+      "upper_quantile": 0.975
+    },
+    "threshold_policy": "semantic decoupling without numeric retuning",
+    "washout_ratio": {
+      "lcb": 3.4402193653734824e-17,
+      "lower_quantile": 0.025000000000000022,
+      "mean": 3.6113166022193105e-17,
+      "n": 40,
+      "ucb": 3.784368050745927e-17,
+      "upper_quantile": 0.975
+    }
+  },
+  "phase1b_summary": {
+    "common_gap": {
+      "lcb": -3.250117484083353e-07,
+      "lower_quantile": 0.025000000000000022,
+      "mean": -2.620630630001397e-08,
+      "n": 40,
+      "ucb": 2.2143111082013888e-07,
+      "upper_quantile": 0.975
+    },
+    "crg": {
+      "lcb": 0.0,
+      "lower_quantile": 0.025000000000000022,
+      "mean": 0.0,
+      "n": 40,
+      "ucb": 0.0,
+      "upper_quantile": 0.975
+    },
+    "delta_crg_pathway": {
+      "lcb": 0.0,
+      "lower_quantile": 0.025000000000000022,
+      "mean": 0.0,
+      "n": 40,
+      "ucb": 0.0,
+      "upper_quantile": 0.975
+    },
+    "delta_crg_plastic": {
+      "lcb": 0.0,
+      "lower_quantile": 0.025000000000000022,
+      "mean": 0.0,
+      "n": 40,
+      "ucb": 0.0,
+      "upper_quantile": 0.975
+    },
+    "hsg": {
+      "lcb": 0.0,
+      "lower_quantile": 0.025000000000000022,
+      "mean": 0.0,
+      "n": 40,
+      "ucb": 0.0,
+      "upper_quantile": 0.975
+    },
+    "ssg": {
+      "lcb": 0.0,
+      "lower_quantile": 0.025000000000000022,
+      "mean": 0.0,
+      "n": 40,
+      "ucb": 0.0,
+      "upper_quantile": 0.975
+    }
+  },
+  "selected_parameters": {
+    "environment_coupling": 0.0,
+    "plastic_rate": 0.0
+  },
+  "stress14": {
+    "condition": "PLASTICITY_ABLATION",
+    "delta_crg": {
+      "lcb": 0.0,
+      "lower_quantile": 0.025000000000000022,
+      "mean": 0.0,
+      "n": 40,
+      "ucb": 0.0,
+      "upper_quantile": 0.975
+    },
+    "gate": "FAIL"
+  },
+  "stress15": {
+    "condition": "ENVIRONMENT_PATHWAY_SEVERED",
+    "delta_crg": {
+      "lcb": 0.0,
+      "lower_quantile": 0.025000000000000022,
+      "mean": 0.0,
+      "n": 40,
+      "ucb": 0.0,
+      "upper_quantile": 0.975
+    },
+    "gate": "FAIL"
+  },
+  "version": "0.4.2"
+}
