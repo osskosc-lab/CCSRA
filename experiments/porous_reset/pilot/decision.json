@@ -1,0 +1,61 @@
+{
+  "gates": {
+    "G2_retain_gt_null": {
+      "estimate": -0.0031697740956599975,
+      "ci95": [
+        -0.007262440199440638,
+        0.0011319609955819762
+      ],
+      "pass": false
+    },
+    "G3_erase_suppresses": {
+      "estimate_ratio": 0.9355556270507518,
+      "ci95": [
+        -7.3637582482724655,
+        13.407309995463097
+      ],
+      "pass": false
+    },
+    "G4_scramble_suppresses": {
+      "estimate_ratio": 1.9540426925941388,
+      "ci95": [
+        -24.40219413236008,
+        33.1584995034205
+      ],
+      "pass": false
+    },
+    "G5_sham_preserves": {
+      "estimate_ratio": 1.0,
+      "ci95": [
+        1.0,
+        1.0
+      ],
+      "pass": true
+    },
+    "G6_direct_leak_placebo": {
+      "estimate_diff_vs_null": -0.0076992242366760695,
+      "ci95": [
+        -0.01603186926630126,
+        0.0005518266866485002
+      ],
+      "pass": true
+    },
+    "G7_source_fingerprint": {
+      "operationalization": "LCB95(mean corr(m, sig_A)_retain - mean corr(m, sig_A)_null) > 0 at W4",
+      "estimate_diff_vs_null": 0.4212685587357311,
+      "ci95": [
+        0.41209302516865143,
+        0.43105989601113814
+      ],
+      "pass": true
+    }
+  },
+  "ratio_denominator_diagnostic": {
+    "reference_mean": -0.0031697740956599975,
+    "near_zero_tolerance": 1e-06,
+    "near_zero_fraction": 0.0005,
+    "sign_flip_fraction": 0.069,
+    "stable": false
+  },
+  "verdict": "STOP_RATIO_DENOMINATOR_UNSTABLE"
+}

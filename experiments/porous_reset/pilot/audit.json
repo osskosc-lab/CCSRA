@@ -1,0 +1,84 @@
+{
+  "validator": "independent stdlib artifact validator",
+  "overall": "PASS",
+  "checks": {
+    "source_hash": {
+      "pass": true,
+      "evidence": "61fd77c5fbcc4ce9b42db0b5b9e4bbde876bad37e3a7794ebcfdbd2027676463"
+    },
+    "prereg_hash": {
+      "pass": true,
+      "evidence": "69736d2475cdcfcd892a7570a85eb39ea405587c910cb5b471e92c4b1b43d5a9"
+    },
+    "phase": {
+      "pass": true,
+      "evidence": "PILOT"
+    },
+    "seed_range": {
+      "pass": true,
+      "evidence": [
+        0,
+        39
+      ]
+    },
+    "primary_window": {
+      "pass": true,
+      "evidence": "W4"
+    },
+    "gamma_not_selected_post_hoc": {
+      "pass": true,
+      "evidence": [
+        "0.42"
+      ]
+    },
+    "complete_paired_cells": {
+      "pass": true,
+      "evidence": {
+        "observed": 1120,
+        "expected": 1120
+      }
+    },
+    "finite_outputs": {
+      "pass": true,
+      "evidence": {
+        "rows": 1120,
+        "numeric_fields": [
+          "crg",
+          "reconstruction_error",
+          "m_norm",
+          "q_norm",
+          "source_alignment",
+          "gamma",
+          "tau_m"
+        ]
+      }
+    },
+    "canonical_crg_identity": {
+      "pass": true,
+      "evidence": {
+        "max_abs_error": 0.0
+      }
+    },
+    "received_input_hashes": {
+      "pass": true,
+      "evidence": {
+        "CCSRA_v0.4.2_POROUS_RESET.original.py": "28ca089c089c938ecb73c741f06423360ddb842b0abe3b7682bb4dd9ddab8fde",
+        "CCSRA_v0.4.2_POROUS_RESET_prereg.original.json": "4cdf5c7ca4d3eb486c912dfafb36f446ec909e2c32e259a22e0fdca53f0f1e82"
+      }
+    },
+    "ratio_stop_enforced": {
+      "pass": true,
+      "evidence": {
+        "verdict": "STOP_RATIO_DENOMINATOR_UNSTABLE",
+        "diagnostic": {
+          "reference_mean": -0.0031697740956599975,
+          "near_zero_tolerance": 1e-06,
+          "near_zero_fraction": 0.0005,
+          "sign_flip_fraction": 0.069,
+          "stable": false
+        }
+      }
+    }
+  },
+  "claim_status": "NO_CONFIRMATORY_CLAIM_PILOT_STOP"
+}

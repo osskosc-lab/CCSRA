@@ -1,0 +1,10 @@
+{
+  "from": "Phase_1_pilot",
+  "to": "STOP_BEFORE_PHASE_2_CONFIRMATORY",
+  "decision": "STOP_RATIO_DENOMINATOR_UNSTABLE",
+  "reason": "At W4, mean retain CRG was -0.0031697740956599975 and 6.9% of paired-bootstrap retain means changed sign, exceeding the preregistered 1% limit. Ratio gates G3 and G4 are therefore not identifiable.",
+  "confirmatory_run_executed": false,
+  "thresholds_changed": false,
+  "gamma_sweep_executed": false,
+  "claim_status": "NO_CONFIRMATORY_CLAIM_PILOT_STOP"
+}
