@@ -1,0 +1,30 @@
+{
+  "validator": "independent source-state/RSA/permutation recomputation",
+  "status": "PASS",
+  "checks": {
+    "phase0_provenance_pass": true,
+    "execution_source_hash_match": true,
+    "expected_phase1_cells": true,
+    "phase1_finite_and_no_nan_inf": true,
+    "rsa_independent_recomputation": true,
+    "permutation_independent_recomputation": true,
+    "scramble_norm_and_value_preservation": true,
+    "deterministic_replay": true,
+    "source_split_disjoint": true,
+    "stopped_phases_have_only_not_run_placeholders": true,
+    "ratio_metrics_unused": true,
+    "no_posthoc_sweeps_or_tuning": true,
+    "phase6_not_performed": true
+  },
+  "recomputed": {
+    "rsa": 0.0003044881391176192,
+    "permutation": {
+      "observed_rsa": 0.0003044881391176192,
+      "null_mean": -0.0001751413461999728,
+      "p_one_sided": 0.4918,
+      "null_sha256": "af2a7993c1fc74589b165cd161567f26f65749598530ca9ad4313b1f071b5505"
+    },
+    "phase1_pair_cells": 1128
+  },
+  "execution_decision": "STOP_FINGERPRINT_NOT_GEOMETRIC"
+}

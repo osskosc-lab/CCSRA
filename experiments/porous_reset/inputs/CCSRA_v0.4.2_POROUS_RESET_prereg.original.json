@@ -1,0 +1,63 @@
+{
+  "experiment": "CCSRA v0.4.2-POROUS-RESET",
+  "status": "DRAFT_PREREGISTRATION",
+  "claim_firewall": {
+    "allowed_if_pass": "A-induced state in E is causally relevant to later B response geometry in this simulator.",
+    "not_allowed": [
+      "memory transfer proven",
+      "personality transfer proven",
+      "consciousness transfer proven",
+      "reincarnation proven",
+      "physical porous media experimentally validated"
+    ]
+  },
+  "primary_question": "Does selective disruption of the slow environmental state reduce later A-like response geometry in B?",
+  "primary_endpoint": "Frozen CCSRA CRG at W4. The included Python file currently uses a surrogate geometry correlation and must be replaced before confirmatory freeze if a canonical CRG already exists.",
+  "primary_arms": [
+    "null",
+    "retain",
+    "sham",
+    "erase",
+    "scramble",
+    "pulse_control",
+    "direct_leak"
+  ],
+  "primary_gamma": {
+    "candidate": 0.42,
+    "rule": "Treat as exploratory candidate only unless provenance/hash of the earlier sweep is verified."
+  },
+  "windows": [
+    "W1",
+    "W2",
+    "W3",
+    "W4"
+  ],
+  "primary_window": "W4",
+  "gates": {
+    "G0": "prereg/config/code hashes match frozen artifacts",
+    "G1": "numerical stability and paired seed alignment pass",
+    "G2": "LCB95(mean CRG_retain - mean CRG_null) > 0",
+    "G3": "UCB95(mean CRG_erase / mean CRG_retain) < 0.50",
+    "G4": "UCB95(mean CRG_scramble / mean CRG_retain) < 0.70",
+    "G5": "LCB95(mean CRG_sham / mean CRG_retain) > 0.80",
+    "G6": "UCB95(mean CRG_direct_leak - mean CRG_null) < 0.05",
+    "G7": "source-specific E fingerprint reproducibility passes",
+    "G8": "W4 effect survives without post-hoc window switching",
+    "G9": "no post-hoc gamma selection",
+    "G10": "all expected artifacts and audit logs are present"
+  },
+  "phase_plan": {
+    "Phase_0": "implementation/provenance audit only",
+    "Phase_1_pilot": "N=40 paired seeds/arm; calibrate thresholds and check power; no claims",
+    "Phase_2_confirmatory": "N=200 paired seeds/arm after full freeze",
+    "Phase_3_stress": [
+      "partial reset dose-response",
+      "tau_m heterogeneity",
+      "colored noise",
+      "topology perturbation",
+      "observation error",
+      "alternative source signals",
+      "gamma robustness at preregistered neighboring values"
+    ]
+  }
+}

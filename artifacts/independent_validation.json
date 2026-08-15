@@ -1,0 +1,30 @@
+{
+  "checks": {
+    "all_recomputed_values_finite": true,
+    "baseline_hash_match": true,
+    "claim_firewall_pass": true,
+    "confirmatory_row_count_40": true,
+    "confirmatory_seed_manifest_match": true,
+    "confirmatory_seeds_unique": true,
+    "decision_gates_match_summary": true,
+    "decision_taxonomy_consistent": true,
+    "numerical_failures_zero": true,
+    "paired_noise_policy_at_seed_level": true,
+    "parameter_freeze_hash_match": true,
+    "pathway_delta_identity": true,
+    "plastic_delta_identity": true,
+    "preregistration_hash_match": true,
+    "reported_means_match_seed_level": true,
+    "seed_cohorts_disjoint": true,
+    "selected_parameters_match": true,
+    "source_hash_match": true
+  },
+  "decision": "SUPPORT_RETENTION_ONLY",
+  "recomputed_means": {
+    "crg": 0.0,
+    "delta_crg_pathway": 0.0,
+    "delta_crg_plastic": 0.0
+  },
+  "status": "PASS",
+  "validator": "independent standard-library recomputation from seed-level CSV"
+}

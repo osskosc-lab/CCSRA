@@ -1,0 +1,29 @@
+{
+  "phase": "Phase 0",
+  "checks": {
+    "v042_hashes_match": true,
+    "canonical_endpoint_present": true,
+    "gamma_frozen": true,
+    "tau_m_frozen": true,
+    "w4_frozen": true,
+    "source_split_disjoint": true,
+    "decoder_prediction_has_no_source_target_reference": true,
+    "ratio_gates_disabled": true
+  },
+  "observed_hashes": {
+    "implementation_sha256": "61fd77c5fbcc4ce9b42db0b5b9e4bbde876bad37e3a7794ebcfdbd2027676463",
+    "pilot_prereg_sha256": "69736d2475cdcfcd892a7570a85eb39ea405587c910cb5b471e92c4b1b43d5a9",
+    "manifest_sha256": "47a29c6565a8678ff27fbf606a57db27f205e7fc63095a5514443e0cb1a073f2",
+    "results_sha256": "58a2bddc68cf51244b1f250aa1643edf8fecdacfb457b22c7d519811c6d5c492",
+    "decision_sha256": "2022fd25f327047ffe7754038e5555feb67d3c0cf3d52d05e9302d87b3073122",
+    "audit_sha256": "daf7dc9ba4822dd3f16504ea91cac43e0cd15e9343afd39fa45ef186c61aa91c"
+  },
+  "canonical_endpoint_source_sha256": "c57b0b818620ad8f9b2aeeae98f5feb086e3203896b3901a9ea584f017fe2a3f",
+  "spec": {
+    "gamma": 0.42,
+    "tau_m": 35.0,
+    "primary_window": "W4",
+    "delay_steps": 240
+  },
+  "status": "PASS"
+}

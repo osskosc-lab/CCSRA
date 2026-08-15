@@ -1,0 +1,32 @@
+{
+  "phase": "Phase 1",
+  "gate": "D1",
+  "sample_size_sources": 48,
+  "primary_metric": "RSA_E=Spearman(vec_upper(D_A),vec_upper(D_E))",
+  "bootstrap": {
+    "rsa_intact": {
+      "estimate": 0.0003044881391176192,
+      "lcb95": -0.030931954687612073,
+      "ucb95": 0.16282848946710032
+    },
+    "rsa_scrambled": {
+      "estimate": -0.017310390667362452
+    },
+    "delta_intact_minus_scrambled": {
+      "estimate": 0.01761487880648007,
+      "lcb95": -0.11312803670766446,
+      "ucb95": 0.15121929944848556
+    },
+    "bootstrap_samples": 2000
+  },
+  "permutation": {
+    "observed_rsa": 0.0003044881391176192,
+    "permutations": 4999,
+    "null_mean": -0.0001751413461999728,
+    "null_ucb95": 0.05090025332095492,
+    "p_one_sided": 0.4918,
+    "null_sha256": "af2a7993c1fc74589b165cd161567f26f65749598530ca9ad4313b1f071b5505"
+  },
+  "gate_result": "FAIL",
+  "next": "STOP_FINGERPRINT_NOT_GEOMETRIC"
+}

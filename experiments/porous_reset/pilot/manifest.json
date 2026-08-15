@@ -1,0 +1,60 @@
+{
+  "experiment": "CCSRA_v0.4.2-POROUS-RESET",
+  "status": "PILOT",
+  "seed_range": [
+    0,
+    39
+  ],
+  "env_config": {
+    "n_nodes": 128,
+    "gamma": 0.42,
+    "tau_m": 35.0,
+    "diff_q": 0.1,
+    "diff_m": 0.015,
+    "eta_memory": 0.3,
+    "m_to_q": 0.08,
+    "dt": 0.05,
+    "noise_q": 0.015,
+    "noise_m": 0.003,
+    "exposure_steps": 240,
+    "washout_steps": 160,
+    "reset_strength": 0.9,
+    "pulse_strength": 0.9,
+    "long_edge_prob": 0.035
+  },
+  "experiment_config": {
+    "input_dim": 8,
+    "response_dim": 8,
+    "n_probes": 24,
+    "n_seeds": 40,
+    "window_delays": [
+      10,
+      50,
+      120,
+      240
+    ],
+    "coupling_to_B": 0.55,
+    "bootstrap_B": 2000,
+    "alpha": 0.05,
+    "erase_ratio_ucb_max": 0.5,
+    "scramble_ratio_ucb_max": 0.7,
+    "sham_ratio_lcb_min": 0.8,
+    "retain_minus_null_lcb_min": 0.0,
+    "direct_leak_minus_null_ucb_max": 0.05
+  },
+  "arms": [
+    "null",
+    "retain",
+    "sham",
+    "erase",
+    "scramble",
+    "pulse_control",
+    "direct_leak"
+  ],
+  "primary_window": "W4",
+  "primary_endpoint": "canonical CCSRA v0.4.2 CRG: (E_null - E_arm)/(E_null + epsilon), E=1-linear_CKA",
+  "source_sha256": "61fd77c5fbcc4ce9b42db0b5b9e4bbde876bad37e3a7794ebcfdbd2027676463",
+  "prereg_path": "experiments\\porous_reset\\protocol\\pilot_prereg.json",
+  "prereg_sha256": "69736d2475cdcfcd892a7570a85eb39ea405587c910cb5b471e92c4b1b43d5a9",
+  "config_sha256": "bddf26dce9ee6473d79e27e1173d8e0269c9f9a836d55a72bd4d5f5838a1b7c4"
+}

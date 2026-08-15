@@ -1,0 +1,27 @@
+{
+  "experiment": "CCSRA v0.4.2-POROUS-RESET",
+  "phase": "PILOT_DEVELOPMENT_ONLY",
+  "frozen_before_run": true,
+  "seed_range": [0, 39],
+  "n_paired_seeds": 40,
+  "gamma": 0.42,
+  "gamma_status": "fixed exploratory candidate; no sweep or post-hoc selection",
+  "primary_window": "W4",
+  "primary_endpoint": "canonical CCSRA v0.4.2 CRG = (E_null-E_arm)/(E_null+1e-12), where E=1-linear_CKA",
+  "candidate_gates": {
+    "G2": "LCB95(mean CRG_retain - mean CRG_null) > 0",
+    "G3": "UCB95(mean CRG_erase / mean CRG_retain) < 0.50",
+    "G4": "UCB95(mean CRG_scramble / mean CRG_retain) < 0.70",
+    "G5": "LCB95(mean CRG_sham / mean CRG_retain) > 0.80",
+    "G6": "UCB95(mean CRG_direct_leak - mean CRG_null) < 0.05",
+    "G7": "LCB95(mean corr(m,sig_A)_retain - mean corr(m,sig_A)_null) > 0 at W4"
+  },
+  "ratio_identifiability_stop": "Do not proceed if abs(mean retain CRG)<=1e-6, or over 1% of paired bootstrap means are within 1e-6 of zero, or over 1% flip sign.",
+  "confirmatory_transition": "Proceed only after audit/tests pass and the ratio endpoint is identifiable. Candidate thresholds will not be tuned to the pilot outcome. Confirmatory seeds must be disjoint and its preregistration committed before execution.",
+  "claim_firewall": "Pilot results support no confirmatory claim. This is an abstract simulator, not a physical porous-media validation or evidence of biological, personal, conscious, or reincarnation memory transfer.",
+  "known_design_constraints": [
+    "retain and sham are identical by construction because the draft defines sham as a no-op",
+    "direct_leak is a legacy arm label; operationally it severs the E-to-B readout",
+    "gamma 0.42 has no verified earlier-sweep provenance"
+  ]
+}
