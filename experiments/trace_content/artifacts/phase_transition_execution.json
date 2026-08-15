@@ -1,0 +1,12 @@
+{
+  "execution_freeze_commit": "ed0593d11539688c3e854ceba244d9d44c2b6410",
+  "phase_0": "PASS",
+  "phase_1_identity_trace": "PASS",
+  "phase_2_dimension": "COMPLETED",
+  "phase_3_scalar_content": "COMPLETED_DESCRIPTIVE_ONLY",
+  "decision": "TRACE_NONFUNCTIONAL_HIGH_DIM",
+  "v043_geometry_conclusion": "STOP_FINGERPRINT_NOT_GEOMETRIC preserved without reinterpretation",
+  "post_hoc_parameter_change": false,
+  "gamma_or_tau_sweep": false,
+  "alternative_geometry_rescue": false
+}

@@ -1,0 +1,18 @@
+{
+  "phase": "Phase 0",
+  "checks": {
+    "v043_hashes_match": true,
+    "v043_stop_preserved": true,
+    "gamma_tau_window_frozen": true,
+    "replicate_split_disjoint": true,
+    "classifier_prediction_has_no_source_label_input": true,
+    "source_bank_schema": true
+  },
+  "observed_hashes": {
+    "source_states_sha256": "37a40d5845913c45d0506c4405e25459338f34018084fadec7876c56930fc5c8",
+    "decision_sha256": "9e45c0f365c90c65960204a7e735610b53d65d4c86b47d89f4a88b3f25364304",
+    "audit_sha256": "1a97b987ed5c75bb965373947c976e012b66de6f1cbd2f4ddb50ffbe71c14b9c",
+    "prereg_sha256": "186732ef1acedb1ccdb48f3c7c7e41838cfa7a9c404e997caeac037bfb971f4d"
+  },
+  "status": "PASS"
+}

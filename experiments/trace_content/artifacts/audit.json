@@ -1,0 +1,46 @@
+{
+  "validator": "independent source-level aggregation/bootstrap/permutation replay",
+  "status": "PASS",
+  "checks": {
+    "execution_code_hash_match": true,
+    "phase1_expected_cells": true,
+    "heldout_replicate_ids_only": true,
+    "source_label_not_prediction_input": true,
+    "bootstrap_independent_recomputation": true,
+    "permutation_independent_recomputation": true,
+    "replicate_states_finite": true,
+    "scramble_norm_and_value_preservation": true,
+    "deterministic_replay": true,
+    "v043_d1_failure_preserved": true,
+    "no_sweeps_tuning_or_window_switch": true
+  },
+  "recomputed": {
+    "intact": {
+      "estimate": 0.8020833333333334,
+      "lcb95": 0.7239583333333334,
+      "ucb95": 0.875
+    },
+    "intact_minus_chance": {
+      "estimate": 0.78125,
+      "lcb95": 0.703125,
+      "ucb95": 0.8541666666666666
+    },
+    "intact_minus_scrambled": {
+      "estimate": 0.7604166666666666,
+      "lcb95": 0.6770833333333334,
+      "ucb95": 0.8333333333333334
+    },
+    "null_minus_chance": {
+      "estimate": -0.010416666666666664,
+      "lcb95": -0.020833333333333332,
+      "ucb95": 0.005208333333333333
+    },
+    "permutation": {
+      "observed_accuracy": 0.8020833333333334,
+      "null_mean": 0.021122974594918985,
+      "p_one_sided": 0.0002,
+      "null_sha256": "f46a24aacbbf59b9d5f28bdb9583cf9b537a4362c3d1503b3de328499a672c72"
+    }
+  },
+  "decision": "TRACE_NONFUNCTIONAL_HIGH_DIM"
+}
