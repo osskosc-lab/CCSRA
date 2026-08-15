@@ -1,0 +1,52 @@
+{
+  "experiment": "CCSRA v0.4.4-TRACE-CONTENT-AUDIT",
+  "version": "0.4.4",
+  "status": "FROZEN_BEFORE_EXECUTION",
+  "question": "What information content, if any, remains in M_E after v0.4.3 found no source-functional-geometry RSA?",
+  "v043_input_freeze": {
+    "source_states_sha256": "37a40d5845913c45d0506c4405e25459338f34018084fadec7876c56930fc5c8",
+    "decision_sha256": "9e45c0f365c90c65960204a7e735610b53d65d4c86b47d89f4a88b3f25364304",
+    "audit_sha256": "1a97b987ed5c75bb965373947c976e012b66de6f1cbd2f4ddb50ffbe71c14b9c",
+    "prereg_sha256": "186732ef1acedb1ccdb48f3c7c7e41838cfa7a9c404e997caeac037bfb971f4d",
+    "frozen_conclusion": "STOP_FINGERPRINT_NOT_GEOMETRIC"
+  },
+  "fixed_model": {
+    "gamma": 0.42,
+    "tau_m": 35.0,
+    "primary_window": "W4",
+    "w4_delay_steps": 240,
+    "topology_source_probe_receiver": "reused byte-for-byte from v0.4.3 source-state bank",
+    "canonical_cka_geometry_conclusion": "v0.4.3 D1 remains FAIL; no alternative metric can replace or reverse it"
+  },
+  "replicate_design": {
+    "sources": 48,
+    "new_noise_replicates_per_source": 12,
+    "replicate_seed_namespace": 44000,
+    "train_replicates": [0, 1, 2, 3, 4, 5],
+    "validation_replicates": [6, 7],
+    "held_out_test_replicates": [8, 9, 10, 11],
+    "split_unit": "replicate within source; same source identity deliberately appears in all splits because source identification is the question",
+    "prediction_prohibited_inputs": ["source_id", "source W_A", "source Y_A", "source signature", "arm label"]
+  },
+  "primary_identity_probe": {
+    "model": "PCA trained on intact training states then multi-output ridge classifier",
+    "pca_dimensions": [1, 2, 4, 8, 16, 32, 64],
+    "primary_dimension": 64,
+    "ridge_alpha_candidates": [0.001, 0.1, 10.0],
+    "alpha_selection": "validation intact at d=64 only; held-out test is never used for selection",
+    "conditions": ["intact", "scrambled", "null"],
+    "chance_accuracy": 0.020833333333333332,
+    "bootstrap_samples": 2000,
+    "permutation_samples": 4999,
+    "unit": "source identity: test-replicate accuracy is averaged within source before resampling"
+  },
+  "gates": {
+    "I1_identity_trace": "LCB95(accuracy_intact-chance)>0 AND LCB95(accuracy_intact-accuracy_scrambled)>0 AND NOT LCB95(accuracy_null-chance)>0",
+    "I1_fail": "STOP_ALIGNMENT_ARTIFACT_OR_NONSPECIFIC_TRACE unless the null condition indicates STOP_INFORMATION_LEAKAGE",
+    "dimension_label": "smallest d in [1,2,4,8,16,32,64] with point accuracy >= 95% of d=64 and LCB95(accuracy_d-chance)>0; d<=4 is TRACE_LOW_DIMENSIONAL, otherwise TRACE_NONFUNCTIONAL_HIGH_DIM",
+    "scalar_content": "descriptive only; no result can revise the v0.4.3 CKA-geometry conclusion"
+  },
+  "predeclared_scalar_features": ["W_A_frobenius_norm", "Y_A_mean", "Y_A_variance", "Y_A_energy", "Gram_trace"],
+  "prohibited": ["gamma sweep", "tau_m sweep", "topology optimization", "threshold tuning", "endpoint change", "window change", "alternative geometry as a rescue of v0.4.3 D1", "natural bridge confirmatory"],
+  "claim_firewall": "This is a synthetic trace-content audit. It does not validate physical porous media or biological, identity, personality, consciousness, subjective-experience, soul, or reincarnation transfer."
+}

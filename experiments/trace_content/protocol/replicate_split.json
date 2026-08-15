@@ -1,0 +1,7 @@
+{
+  "train_replicates": [0, 1, 2, 3, 4, 5],
+  "validation_replicates": [6, 7],
+  "held_out_test_replicates": [8, 9, 10, 11],
+  "source_ids": [0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 24, 25, 26, 27, 28, 29, 30, 31, 32, 33, 34, 35, 36, 37, 38, 39, 40, 41, 42, 43, 44, 45, 46, 47],
+  "rule": "Train/test share source identities intentionally, but never replicate IDs or random-noise streams. Source ID is a training label only and is not an input at prediction."
+}
