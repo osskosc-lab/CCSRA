@@ -1,0 +1,168 @@
+{
+  "experiment": "CCSRA v0.4.3-POROUS-BRIDGE-DIAGNOSTIC",
+  "version": "0.4.3",
+  "commit": "78572e7db220a687ef3ad7838c4b9f04ceea5901",
+  "code_sha256": {
+    "porous_bridge.py": "2e364c7cd00fa97ca1a4fe7422223d3cbfdb381e6e287619c624f344e9ebfbea",
+    "decoders.py": "9df8d0130a8c0f51b761e4e51532fc8fd9056d091c9f2de5e04ab671d4c3e14c",
+    "diagnostics.py": "a73ffa72e088c8b334caf653fda86be8e6e6f3198508abd0c9f66eba4d5e7431"
+  },
+  "prereg_sha256": "186732ef1acedb1ccdb48f3c7c7e41838cfa7a9c404e997caeac037bfb971f4d",
+  "canonical_endpoint_sha256": "c57b0b818620ad8f9b2aeeae98f5feb086e3203896b3901a9ea584f017fe2a3f",
+  "phase_completed": [
+    1
+  ],
+  "decision": "STOP_FINGERPRINT_NOT_GEOMETRIC",
+  "stop_reason": "STOP_FINGERPRINT_NOT_GEOMETRIC",
+  "gate_results": {
+    "phase1": "FAIL"
+  },
+  "sample_sizes": {
+    "phase1_sources": 48,
+    "phase2_test_sources": 8,
+    "phase3_paired_seeds": 40,
+    "phase4_paired_seeds": 40,
+    "phase5_receiver_pairs": 40
+  },
+  "source_split": {
+    "train": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18,
+      19,
+      20,
+      21,
+      22,
+      23,
+      24,
+      25,
+      26,
+      27,
+      28,
+      29,
+      30,
+      31
+    ],
+    "validation": [
+      32,
+      33,
+      34,
+      35,
+      36,
+      37,
+      38,
+      39
+    ],
+    "test": [
+      40,
+      41,
+      42,
+      43,
+      44,
+      45,
+      46,
+      47
+    ]
+  },
+  "primary_metrics": {
+    "phase1": {
+      "phase": "Phase 1",
+      "gate": "D1",
+      "sample_size_sources": 48,
+      "primary_metric": "RSA_E=Spearman(vec_upper(D_A),vec_upper(D_E))",
+      "bootstrap": {
+        "rsa_intact": {
+          "estimate": 0.0003044881391176192,
+          "lcb95": -0.030931954687612073,
+          "ucb95": 0.16282848946710032
+        },
+        "rsa_scrambled": {
+          "estimate": -0.017310390667362452
+        },
+        "delta_intact_minus_scrambled": {
+          "estimate": 0.01761487880648007,
+          "lcb95": -0.11312803670766446,
+          "ucb95": 0.15121929944848556
+        },
+        "bootstrap_samples": 2000
+      },
+      "permutation": {
+        "observed_rsa": 0.0003044881391176192,
+        "permutations": 4999,
+        "null_mean": -0.0001751413461999728,
+        "null_ucb95": 0.05090025332095492,
+        "p_one_sided": 0.4918,
+        "null_sha256": "af2a7993c1fc74589b165cd161567f26f65749598530ca9ad4313b1f071b5505"
+      },
+      "gate_result": "FAIL",
+      "next": "STOP_FINGERPRINT_NOT_GEOMETRIC"
+    }
+  },
+  "confidence_intervals": {
+    "phase1": {
+      "phase": "Phase 1",
+      "gate": "D1",
+      "sample_size_sources": 48,
+      "primary_metric": "RSA_E=Spearman(vec_upper(D_A),vec_upper(D_E))",
+      "bootstrap": {
+        "rsa_intact": {
+          "estimate": 0.0003044881391176192,
+          "lcb95": -0.030931954687612073,
+          "ucb95": 0.16282848946710032
+        },
+        "rsa_scrambled": {
+          "estimate": -0.017310390667362452
+        },
+        "delta_intact_minus_scrambled": {
+          "estimate": 0.01761487880648007,
+          "lcb95": -0.11312803670766446,
+          "ucb95": 0.15121929944848556
+        },
+        "bootstrap_samples": 2000
+      },
+      "permutation": {
+        "observed_rsa": 0.0003044881391176192,
+        "permutations": 4999,
+        "null_mean": -0.0001751413461999728,
+        "null_ucb95": 0.05090025332095492,
+        "p_one_sided": 0.4918,
+        "null_sha256": "af2a7993c1fc74589b165cd161567f26f65749598530ca9ad4313b1f071b5505"
+      },
+      "gate_result": "FAIL",
+      "next": "STOP_FINGERPRINT_NOT_GEOMETRIC"
+    }
+  },
+  "permutation_results": {
+    "observed_rsa": 0.0003044881391176192,
+    "permutations": 4999,
+    "null_mean": -0.0001751413461999728,
+    "null_ucb95": 0.05090025332095492,
+    "p_one_sided": 0.4918,
+    "null_sha256": "af2a7993c1fc74589b165cd161567f26f65749598530ca9ad4313b1f071b5505"
+  },
+  "ratio_metrics_used": false,
+  "gamma_sweep_performed": false,
+  "threshold_tuning_after_results": false,
+  "window_switching": false,
+  "confirmatory_run_performed": false,
+  "phase6_authorized": false,
+  "claim_level": "Within the synthetic CCSRA model, a source-induced environmental state contained information sufficient to influence later receiver response geometry.",
+  "claim_firewall": "Synthetic model only; no physical, biological, identity, consciousness, soul, or reincarnation claim is permitted.",
+  "manifest_file_count": 38
+}

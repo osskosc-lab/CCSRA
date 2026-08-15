@@ -1,0 +1,230 @@
+{
+  "experiment": "CCSRA v0.4.3-POROUS-BRIDGE-DIAGNOSTIC",
+  "version": "0.4.3",
+  "files": [
+    {
+      "path": "__init__.py",
+      "bytes": 45,
+      "sha256": "1b970e80ed535c0aa03e2cb5f614d4707e1fd1921f253c2f4df1448df975f1a8"
+    },
+    {
+      "path": "__pycache__/__init__.cpython-313.pyc",
+      "bytes": 283,
+      "sha256": "065c01ef1d7435acda7a26db57a11bb20ca1b4e01c1c7c9524d01446cffb3d0c"
+    },
+    {
+      "path": "__pycache__/validate_results.cpython-313.pyc",
+      "bytes": 13994,
+      "sha256": "1b29a067f7c0447f77b09df85f2b9fe93bd008794d2bc477432aa5d272358cb4"
+    },
+    {
+      "path": "artifacts/audit.json",
+      "bytes": 1027,
+      "sha256": "1a97b987ed5c75bb965373947c976e012b66de6f1cbd2f4ddb50ffbe71c14b9c"
+    },
+    {
+      "path": "artifacts/decision.json",
+      "bytes": 4532,
+      "sha256": "9e45c0f365c90c65960204a7e735610b53d65d4c86b47d89f4a88b3f25364304"
+    },
+    {
+      "path": "artifacts/phase0_provenance.json",
+      "bytes": 1132,
+      "sha256": "8507f2e3e2c244d8c1ded9d012d7ab7d9714b762c729c6a7bbb7fcb9cd607c1a"
+    },
+    {
+      "path": "artifacts/phase_transition_execution.json",
+      "bytes": 493,
+      "sha256": "e5d1865d0561a5a14f4df0a0a33d698c6545b124cb70ccc5c29dcb0162f9ad1c"
+    },
+    {
+      "path": "protocol/phase_transition.json",
+      "bytes": 660,
+      "sha256": "e376755ace16c52cf3d551cb42cf1d10ddec6f4b1ea70c36ae5e92200c2a79bb"
+    },
+    {
+      "path": "protocol/preregistration_v0.4.3.json",
+      "bytes": 3976,
+      "sha256": "186732ef1acedb1ccdb48f3c7c7e41838cfa7a9c404e997caeac037bfb971f4d"
+    },
+    {
+      "path": "protocol/source_split.json",
+      "bytes": 658,
+      "sha256": "28d1ab48b621d22c4b9c817e4dfcd54a95eed878f9434b601e2f828a1cb679fe"
+    },
+    {
+      "path": "README.md",
+      "bytes": 1026,
+      "sha256": "75ee9504e10c07f78cde0ccc163108e63d0fa26ad73a728cb9696c134d7f5a71"
+    },
+    {
+      "path": "reports/BRIDGE_DIAGNOSTIC_RESULT.md",
+      "bytes": 3646,
+      "sha256": "e35abd9010cc5b268e503f95d7150f666dfedb30ad0e2ce59590679587ddc437"
+    },
+    {
+      "path": "results/phase1_rsa.csv",
+      "bytes": 71716,
+      "sha256": "e3f0435ebd7ba59c814a226a82c1a1d60648b977a79a842cc55e0b5e107055ac"
+    },
+    {
+      "path": "results/phase1_source_diagnostics.csv",
+      "bytes": 3896,
+      "sha256": "1c189ca1d749e619fb80637d89e2575b644af68e41c8622e7c2b4759e856dd79"
+    },
+    {
+      "path": "results/phase1_source_states.npz",
+      "bytes": 433653,
+      "sha256": "37a40d5845913c45d0506c4405e25459338f34018084fadec7876c56930fc5c8"
+    },
+    {
+      "path": "results/phase1_summary.json",
+      "bytes": 913,
+      "sha256": "ec18d67c697ef19a4e9fe8881b1e3577792f374e834296856067a25586ed8909"
+    },
+    {
+      "path": "results/phase2_decoder.csv",
+      "bytes": 55,
+      "sha256": "9e47b3f137c4ef7926d4559259b9ca23ecfe27e6a5142c294af6220933467018"
+    },
+    {
+      "path": "results/phase3_endpoint_oracle.csv",
+      "bytes": 55,
+      "sha256": "9e47b3f137c4ef7926d4559259b9ca23ecfe27e6a5142c294af6220933467018"
+    },
+    {
+      "path": "results/phase4_receiver_oracle.csv",
+      "bytes": 55,
+      "sha256": "9e47b3f137c4ef7926d4559259b9ca23ecfe27e6a5142c294af6220933467018"
+    },
+    {
+      "path": "results/phase5_decoded_bridge.csv",
+      "bytes": 55,
+      "sha256": "9e47b3f137c4ef7926d4559259b9ca23ecfe27e6a5142c294af6220933467018"
+    },
+    {
+      "path": "results/phase6_natural_bridge.csv",
+      "bytes": 55,
+      "sha256": "9e47b3f137c4ef7926d4559259b9ca23ecfe27e6a5142c294af6220933467018"
+    },
+    {
+      "path": "src/__init__.py",
+      "bytes": 73,
+      "sha256": "963ffc454419f07a32fbd1d857926c349144951420348357af3840aa991c58ca"
+    },
+    {
+      "path": "src/__pycache__/__init__.cpython-313.pyc",
+      "bytes": 315,
+      "sha256": "3605238e1120c79d28f00a8a43710e766748b9541850ba1cc40635b201209dc8"
+    },
+    {
+      "path": "src/__pycache__/decoders.cpython-313.pyc",
+      "bytes": 6364,
+      "sha256": "a37615a9ecf3ccf7ee3653ce5f99c2ce752f050756f50f057685dd9edb63ddff"
+    },
+    {
+      "path": "src/__pycache__/diagnostics.cpython-313.pyc",
+      "bytes": 11340,
+      "sha256": "8da50c6cd4be6ee48d7f64ad16334ab48806afcdc862a8aae84e89920c159622"
+    },
+    {
+      "path": "src/__pycache__/porous_bridge.cpython-313.pyc",
+      "bytes": 51181,
+      "sha256": "b6bbd4bbab4fbb2e098d18f74e84dc44ce4794a4ceabe163d247fdae7c4a6d87"
+    },
+    {
+      "path": "src/decoders.py",
+      "bytes": 3936,
+      "sha256": "9df8d0130a8c0f51b761e4e51532fc8fd9056d091c9f2de5e04ab671d4c3e14c"
+    },
+    {
+      "path": "src/diagnostics.py",
+      "bytes": 6862,
+      "sha256": "a73ffa72e088c8b334caf653fda86be8e6e6f3198508abd0c9f66eba4d5e7431"
+    },
+    {
+      "path": "src/porous_bridge.py",
+      "bytes": 38267,
+      "sha256": "2e364c7cd00fa97ca1a4fe7422223d3cbfdb381e6e287619c624f344e9ebfbea"
+    },
+    {
+      "path": "tests/__init__.py",
+      "bytes": 53,
+      "sha256": "4267fc56df459c9d9b3812180e6c3569760258e9d56a505f4389d4060b4c9151"
+    },
+    {
+      "path": "tests/__pycache__/__init__.cpython-313.pyc",
+      "bytes": 297,
+      "sha256": "53a36c40a3abc98705508e50cbb07924fb7cd0b5d1f683ae07912e159c0d6033"
+    },
+    {
+      "path": "tests/__pycache__/test_controls.cpython-313.pyc",
+      "bytes": 2478,
+      "sha256": "22ebb7ddcdaac48d5a9f2a6d2c23de3c08aae891fc788d7d68f2464aacee74f7"
+    },
+    {
+      "path": "tests/__pycache__/test_decoder_leakage.cpython-313.pyc",
+      "bytes": 2147,
+      "sha256": "37658d50572b3cc14355857ff3369d92a5c521d09f212a299386a58a358a753a"
+    },
+    {
+      "path": "tests/__pycache__/test_oracle.cpython-313.pyc",
+      "bytes": 1833,
+      "sha256": "c54b39f103202d33f7e45ebbe3a4b88be2f95fb6768ee542d97a85ead62e3243"
+    },
+    {
+      "path": "tests/__pycache__/test_provenance.cpython-313.pyc",
+      "bytes": 1502,
+      "sha256": "b2bcfff64d0886e3df37e4b12084ba73fc5bbceb8c83b53cc2c95720b97a9f61"
+    },
+    {
+      "path": "tests/__pycache__/test_source_split.cpython-313.pyc",
+      "bytes": 2274,
+      "sha256": "abac160b5ed4daa3c8402a7b9f5d07e85f31d60d5aed794975153eb8df7eb064"
+    },
+    {
+      "path": "tests/__pycache__/test_statistics.cpython-313.pyc",
+      "bytes": 2466,
+      "sha256": "5e9e0585d5ce753edeb4d703085554ca51d15fa66307d9205f6f3fba0a2ec476"
+    },
+    {
+      "path": "tests/test_controls.py",
+      "bytes": 1041,
+      "sha256": "06d2731d0ed9f473e7188756a2fed3692fe4f155f76382f62dd5ae7ca4346b3c"
+    },
+    {
+      "path": "tests/test_decoder_leakage.py",
+      "bytes": 745,
+      "sha256": "d9c3ced5bbb0b5b99cb4717a268ec18734567f300360bea4667730d66d88ebac"
+    },
+    {
+      "path": "tests/test_oracle.py",
+      "bytes": 769,
+      "sha256": "67ef9df8530008eeb8276febd537cb0ee4ba835384f331131e9f7af06c8c1ad7"
+    },
+    {
+      "path": "tests/test_provenance.py",
+      "bytes": 501,
+      "sha256": "987bc2d56d8042a51a08c7cd943e35924202cdb63d51cb0a719f3015d8d9ceba"
+    },
+    {
+      "path": "tests/test_source_split.py",
+      "bytes": 981,
+      "sha256": "903c7e9b274f08ff6ed60aed08f5d0cce9032ca1bc7a49f013e0609d65c7f7e2"
+    },
+    {
+      "path": "tests/test_statistics.py",
+      "bytes": 1024,
+      "sha256": "2b23643bf7b2f3108008f4494497b67c0f4fbc2d6ef8683aedc34ceee8a33898"
+    },
+    {
+      "path": "validate_results.py",
+      "bytes": 8134,
+      "sha256": "7cc251a33fb31f48cc45790584b0792566212b01dc0ba45c31e3e161f08222f5"
+    }
+  ],
+  "self_hash_exclusion": [
+    "artifacts/manifest.json",
+    "artifacts/hashes.json"
+  ]
+}

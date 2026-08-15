@@ -1,0 +1,10 @@
+{
+  "execution_freeze_commit": "78572e7db220a687ef3ad7838c4b9f04ceea5901",
+  "phase_0": "PASS",
+  "phase_1": "FAIL_D1",
+  "transition": "STOP_FINGERPRINT_NOT_GEOMETRIC",
+  "not_executed": ["Phase 2", "Phase 3", "Phase 4", "Phase 5", "Phase 6 N=200 natural bridge confirmatory"],
+  "reason": "D1 required positive lower confidence bounds for intact RSA and intact-minus-scrambled RSA. Both lower bounds were non-positive.",
+  "post_hoc_parameter_change": false,
+  "phase_6_authorized": false
+}
