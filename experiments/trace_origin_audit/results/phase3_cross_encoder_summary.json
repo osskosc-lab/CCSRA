@@ -1,0 +1,87 @@
+{
+  "phase": "Phase 3",
+  "acc_cross_encoder": {
+    "estimate": 0.015625,
+    "lcb95": 0.006510416666666667,
+    "ucb95": 0.02734375,
+    "bootstrap_samples": 4999,
+    "confidence": 0.95
+  },
+  "acc_cross_encoder_minus_chance": {
+    "estimate": -0.005208333333333331,
+    "lcb95": -0.014322916666666664,
+    "ucb95": 0.006510416666666668,
+    "bootstrap_samples": 4999,
+    "confidence": 0.95
+  },
+  "per_encoder": {
+    "Enc_1": {
+      "acc_cross": {
+        "estimate": 0.010416666666666666,
+        "lcb95": 0.0,
+        "ucb95": 0.026041666666666668,
+        "bootstrap_samples": 4999,
+        "confidence": 0.95
+      },
+      "acc_cross_minus_chance": {
+        "estimate": -0.010416666666666664,
+        "lcb95": -0.020833333333333332,
+        "ucb95": 0.005208333333333333,
+        "bootstrap_samples": 4999,
+        "confidence": 0.95
+      }
+    },
+    "Enc_2": {
+      "acc_cross": {
+        "estimate": 0.015625,
+        "lcb95": 0.0,
+        "ucb95": 0.036458333333333336,
+        "bootstrap_samples": 4999,
+        "confidence": 0.95
+      },
+      "acc_cross_minus_chance": {
+        "estimate": -0.005208333333333333,
+        "lcb95": -0.020833333333333332,
+        "ucb95": 0.015624999999999995,
+        "bootstrap_samples": 4999,
+        "confidence": 0.95
+      }
+    },
+    "Enc_3": {
+      "acc_cross": {
+        "estimate": 0.020833333333333332,
+        "lcb95": 0.0,
+        "ucb95": 0.046875,
+        "bootstrap_samples": 4999,
+        "confidence": 0.95
+      },
+      "acc_cross_minus_chance": {
+        "estimate": 1.1564823173178713e-18,
+        "lcb95": -0.020833333333333332,
+        "ucb95": 0.026041666666666668,
+        "bootstrap_samples": 4999,
+        "confidence": 0.95
+      }
+    },
+    "Enc_4": {
+      "acc_cross": {
+        "estimate": 0.015625,
+        "lcb95": 0.0,
+        "ucb95": 0.041666666666666664,
+        "bootstrap_samples": 4999,
+        "confidence": 0.95
+      },
+      "acc_cross_minus_chance": {
+        "estimate": -0.005208333333333332,
+        "lcb95": -0.020833333333333332,
+        "ucb95": 0.020833333333333332,
+        "bootstrap_samples": 4999,
+        "confidence": 0.95
+      }
+    }
+  },
+  "evidence_for_encoder_invariance": false,
+  "otherwise_label": "NO_EVIDENCE_FOR_CROSS_ENCODER_INVARIANCE",
+  "resampling_unit": "source identity after averaging the four encoders within source",
+  "classifier_refit": false
+}

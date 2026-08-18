@@ -1,0 +1,8 @@
+{
+  "sources": 48,
+  "replicates_per_source": 12,
+  "train_replicates": [0, 1, 2, 3, 4, 5],
+  "validation_replicates": [6, 7],
+  "held_out_test_replicates": [8, 9, 10, 11],
+  "resampling_unit": "source identity; replicate correctness is averaged within each source before bootstrap or paired comparison."
+}

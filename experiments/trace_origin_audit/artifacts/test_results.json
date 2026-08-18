@@ -1,0 +1,31 @@
+{
+  "execution_freeze_sha": "aad1a4e76fd53d6c9988f3019c56d038002add2c",
+  "v045_targeted_tests": {
+    "command": "PYTHONDONTWRITEBYTECODE=1 PYTHONPATH=src:. python -m unittest discover -s experiments/trace_origin_audit/tests -v",
+    "passed": 11,
+    "failed": 0,
+    "status": "PASS"
+  },
+  "directly_consumed_v044_tests": {
+    "command": "PYTHONDONTWRITEBYTECODE=1 PYTHONPATH=src:. python -m unittest discover -s experiments/trace_content/tests -v",
+    "passed": 9,
+    "failed": 0,
+    "status": "PASS"
+  },
+  "v042_regression_tests": {
+    "command": "PYTHONDONTWRITEBYTECODE=1 PYTHONPATH=src:. python -m unittest discover -s tests -v",
+    "passed": 35,
+    "failed": 1,
+    "status": "INHERITED_FAILURE_RECORDED",
+    "failure": "experiments.porous_bridge.tests.test_provenance reruns v0.4.3 Phase 0 against a v0.4.2 pilot manifest/results/decision whose hashes no longer match the already frozen v0.4.3 preregistration. v0.4.5 does not consume those mutable v0.4.2 pilot artifacts; it verifies the exact v0.4.3 source-bank, decision, audit, and preregistration hashes directly."
+  },
+  "v043_unit_tests": {
+    "command": "PYTHONDONTWRITEBYTECODE=1 PYTHONPATH=src:. python -m unittest discover -s experiments/porous_bridge/tests -v",
+    "passed": 10,
+    "failed": 1,
+    "status": "INHERITED_FAILURE_RECORDED",
+    "failure": "The frozen v0.4.3 Phase-0 test has the same non-transitive v0.4.2 pilot-artifact provenance mismatch described above."
+  },
+  "repository_wide_status": "NOT_ALL_LEGACY_TESTS_PASS",
+  "interpretation": "The v0.4.5 implementation and its directly consumed v0.4.4 dependency tests passed before execution. The inherited v0.4.3 parent-provenance failure is reported rather than hidden; it was not repaired or used to alter the v0.4.5 source bank."
+}

@@ -1,0 +1,7 @@
+{
+  "phase_0": {"pass": "execute phases 1-5", "fail": "STOP_PROVENANCE_OR_SPEC_MISMATCH"},
+  "phase_1": {"pass_or_fail": "record O1 diagnostics, then proceed to the code-swap causal test"},
+  "phase_2": {"code_dominant": "continue secondary origin tests", "function_dominant": "continue secondary origin tests", "unresolved": "continue secondary origin tests"},
+  "phase_5": {"common_code_above_chance": "STOP_INFORMATION_LEAKAGE", "otherwise": "apply preregistered final decision logic"},
+  "numerical": {"nonfinite_or_missing_or_replay_failure": "STOP_NUMERICAL_INVALIDITY"}
+}

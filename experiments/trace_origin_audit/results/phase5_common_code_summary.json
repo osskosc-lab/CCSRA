@@ -1,0 +1,27 @@
+{
+  "phase": "Phase 5",
+  "acc_common_code": {
+    "estimate": 0.020833333333333332,
+    "lcb95": 0.0,
+    "ucb95": 0.046875,
+    "bootstrap_samples": 4999,
+    "confidence": 0.95
+  },
+  "acc_common_code_minus_chance": {
+    "estimate": 1.1564823173178713e-18,
+    "lcb95": -0.020833333333333332,
+    "ucb95": 0.02604166666666667,
+    "bootstrap_samples": 4999,
+    "confidence": 0.95
+  },
+  "acc_null": {
+    "estimate": 0.020833333333333332,
+    "lcb95": 0.0,
+    "ucb95": 0.046875,
+    "bootstrap_samples": 4999,
+    "confidence": 0.95
+  },
+  "hard_stop_information_leakage": false,
+  "resampling_unit": "source identity",
+  "common_code_input_has_no_source_dependent_vector": true
+}

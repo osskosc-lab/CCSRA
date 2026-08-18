@@ -1,0 +1,49 @@
+{
+  "phase": "Phase 2",
+  "primary_gate": "O2_CODE_ORIGIN",
+  "acc_functional_source": {
+    "estimate": 0.005208333333333333,
+    "lcb95": 0.0,
+    "ucb95": 0.015625,
+    "bootstrap_samples": 4999,
+    "confidence": 0.95
+  },
+  "acc_code_donor": {
+    "estimate": 0.7864583333333334,
+    "lcb95": 0.7239583333333334,
+    "ucb95": 0.8489583333333334,
+    "bootstrap_samples": 4999,
+    "confidence": 0.95
+  },
+  "delta_code": {
+    "estimate": 0.78125,
+    "lcb95": 0.7135416666666666,
+    "ucb95": 0.8489583333333334,
+    "bootstrap_samples": 4999,
+    "confidence": 0.95
+  },
+  "acc_code_donor_minus_chance": {
+    "estimate": 0.765625,
+    "lcb95": 0.703125,
+    "ucb95": 0.828125,
+    "bootstrap_samples": 4999,
+    "confidence": 0.95
+  },
+  "acc_functional_source_minus_chance": {
+    "estimate": -0.015625,
+    "lcb95": -0.020833333333333332,
+    "ucb95": -0.005208333333333332,
+    "bootstrap_samples": 4999,
+    "confidence": 0.95
+  },
+  "intermediate_label": "TRACE_FOLLOWS_INJECTED_CODE",
+  "code_dominant": true,
+  "function_dominant": false,
+  "resampling_unit": "source identity",
+  "held_out_replicates_only": [
+    8,
+    9,
+    10,
+    11
+  ]
+}

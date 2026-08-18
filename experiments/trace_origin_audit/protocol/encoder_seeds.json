@@ -1,0 +1,11 @@
+{
+  "generator": "numpy.random.default_rng(numpy.random.SeedSequence([namespace, encoder_index]))",
+  "namespace": 45100,
+  "encoders": {
+    "Enc_1": [45100, 1],
+    "Enc_2": [45100, 2],
+    "Enc_3": [45100, 3],
+    "Enc_4": [45100, 4]
+  },
+  "normalization": "Encoder entries are N(0,1)/sqrt(64); each source signature is L2-normalized after Enc_k vec(W_i)."
+}

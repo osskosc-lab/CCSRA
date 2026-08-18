@@ -1,0 +1,163 @@
+{
+  "experiment": "CCSRA v0.4.5-TRACE-ORIGIN-AUDIT",
+  "version": "0.4.5",
+  "status": "FROZEN_BEFORE_EXECUTION",
+  "parent_commit": "58ab1e78e286220a70ab28f44c025d9b52509c9c",
+  "question": "When canonical source functional identity and the explicitly injected high-dimensional code are dissociated, does M_E follow functional source identity or code identity?",
+  "primary_endpoint": "Delta_CODE = Acc_C - Acc_F on held-out code-swap replicates, resampled by source identity.",
+  "claim_firewall": {
+    "maximum_allowed_interpretation": "Within the frozen synthetic CCSRA model, this audit identifies the representational origin of a previously observed high-dimensional environmental identity trace.",
+    "permitted": [
+      "The synthetic environmental state may retain source-specific or code-specific high-dimensional information.",
+      "Code-swap can distinguish whether retained identity follows a functional source label or an injected code donor label.",
+      "Cross-encoder transfer tests representation dependence.",
+      "Random-code controls test generic high-dimensional code retention."
+    ],
+    "forbidden": [
+      "physical porous media validated",
+      "biological memory transfer",
+      "identity or personality transfer",
+      "consciousness or subjective-experience transfer",
+      "soul transfer",
+      "reincarnation demonstrated",
+      "v0.4.3 canonical functional-geometry failure overturned"
+    ]
+  },
+  "inherited_frozen_results": {
+    "v0.4.3": {
+      "decision": "STOP_FINGERPRINT_NOT_GEOMETRIC",
+      "canonical_functional_geometry": "FAIL and not eligible for metric substitution or rescue"
+    },
+    "v0.4.4": {
+      "decision": "TRACE_NONFUNCTIONAL_HIGH_DIM",
+      "held_out_source_id_accuracy_d64": 0.8020833333333334,
+      "held_out_accuracy_ci95": [0.7239583333333334, 0.875],
+      "intact_minus_chance": 0.78125,
+      "intact_minus_scrambled": 0.7604166666666666,
+      "null_minus_chance": -0.010416666666666664,
+      "permutation_p": 0.0002,
+      "permutations": 4999,
+      "d95": 64
+    }
+  },
+  "frozen_configuration": {
+    "sources": 48,
+    "environment_nodes": 128,
+    "gamma": 0.42,
+    "tau_m": 35.0,
+    "primary_environment_window": "W4",
+    "W4_delay_steps": 240,
+    "replicates_per_source": 12,
+    "train_replicates": [0, 1, 2, 3, 4, 5],
+    "validation_replicates": [6, 7],
+    "held_out_test_replicates": [8, 9, 10, 11],
+    "noise_seed_namespace": 44000,
+    "source_bank_seed": 43000,
+    "bootstrap_samples": 4999,
+    "permutation_samples": 4999,
+    "primary_pca_dimensions": 64,
+    "ridge_alpha_candidates": [0.001, 0.1, 10.0],
+    "frozen_items": [
+      "v0.4.4 source identities, W_i, Y_i, Enc_0, s_i, graph, Laplacian, probes, environment equations, waveform, noise model, and classifier family",
+      "v0.4.4 original intact train/validation state bank used to fit and select the original-signature classifier",
+      "v0.4.3 canonical functional RSA and environmental distance definition"
+    ],
+    "prohibited": [
+      "gamma sweep",
+      "tau_m sweep",
+      "topology optimization",
+      "source selection after outcomes",
+      "primary-window switching",
+      "threshold tuning after outcomes",
+      "test-set-driven classifier tuning",
+      "functional-geometry metric rescue",
+      "decoder-to-B, receiver bridge, natural bridge, or N=200 reconstruction experiments"
+    ]
+  },
+  "frozen_provenance": {
+    "hash_policy": "SHA-256 of raw binary files; repository text files are normalized from CRLF to LF before hashing so the fixed Git artifact identity is independent of checkout line-ending conversion.",
+    "expected_hashes": {
+      "v043_source_bank_npz": "37a40d5845913c45d0506c4405e25459338f34018084fadec7876c56930fc5c8",
+      "v043_decision": "9e45c0f365c90c65960204a7e735610b53d65d4c86b47d89f4a88b3f25364304",
+      "v043_audit": "1a97b987ed5c75bb965373947c976e012b66de6f1cbd2f4ddb50ffbe71c14b9c",
+      "v043_preregistration": "186732ef1acedb1ccdb48f3c7c7e41838cfa7a9c404e997caeac037bfb971f4d",
+      "v043_phase1_rsa": "d767525f02fc67c1bacbb4ef414dd97ea9439c171d17c90c358dd3db2e3a6289",
+      "v044_decision": "ee9b3b56a75e909d9c4d1dfc2b577c58e89efebf82939870b940116d2ab73950",
+      "v044_audit": "77bc1f91da55a6153f74d05756ba964db05c90635befd1fd2e475dc0ff2f2360",
+      "v044_preregistration": "831b2e123f386b6e8f707e1d404c90a808907e02d22defdd4248d882fe3dea20",
+      "v044_replicate_states": "957df752067d9dc362cc89635a9b8837addfe017dfdfc8347c645893bbe869b4",
+      "v044_prediction_rows": "20845f638589575c71c8dfbbea1989f71fe8b645e370beb0e0692fbf3ec0080f",
+      "v044_classifier": "0e64795903aec5ae7f322d7777c7cd7613bfa1ef8d260953ec09100c158f89d2",
+      "v042_environment": "61fd77c5fbcc4ce9b42db0b5b9e4bbde876bad37e3a7794ebcfdbd2027676463",
+      "source_ids_array": "e6b0000f3a91e87994e451f0f566f70d81953bdb1b4dd67f34be77f9f4986437",
+      "source_weights_array": "c0ac7b620d9cb84e9d90276f0e6f4808d1b0f140c824ec82aeb408f772a81839",
+      "source_responses_array": "5afa23c5369894478d85b7de492eaf0d78e24dfbd933bf84e4c077e3bb82617d",
+      "source_signatures_array": "5e5a07fa2e8e2f0fbf041b0e3fb1c70230d38a65a0044fb05b6cc0e4db3f04da",
+      "graph_laplacian_array": "612c02d5ef2eeb8271bd3e31137210d9480240ace70f83571b1b19e5a0851968",
+      "probes_array": "a11eca9e18ee8c44931428880fb8d70fb13644f4d52beb5e8f9b5c7eaa5fa23f",
+      "encoder0_array": "8f2d1a2661839ec3c690937d20e4ab839206a15ba9160f5057cd87abbbc3d738"
+    }
+  },
+  "phase_1_signature_geometry": {
+    "new_simulation_required": false,
+    "D_sig": "1 - cosine_similarity(s_i, s_j)",
+    "D_E": "frozen v0.4.3 environmental-state cosine distance",
+    "RSA_sig": "Spearman(vec_upper(D_sig), vec_upper(D_E))",
+    "RSA_func": "frozen v0.4.3 canonical RSA; no functional geometry is redefined",
+    "gates": {
+      "O1a": "LCB95(RSA_sig) > 0",
+      "O1b": "LCB95(RSA_sig - RSA_func) > 0"
+    },
+    "permutations": 4999
+  },
+  "phase_2_code_swap": {
+    "condition": "(F_i, s_i) -> (F_i, s_pi(i))",
+    "invariants": ["W_i unchanged", "Y_i unchanged", "functional source label i unchanged", "only the injected signature is replaced"],
+    "classifier": "PCA and ridge are fit/selected only on v0.4.4 original-signature train/validation states; no code-swap row can enter training or validation.",
+    "scores": {
+      "Acc_F": "prediction equals functional source i",
+      "Acc_C": "prediction equals code donor pi(i)",
+      "Delta_CODE": "Acc_C - Acc_F"
+    },
+    "gates": {
+      "code_dominant": "LCB95(Delta_CODE)>0 AND LCB95(Acc_C-1/48)>0",
+      "function_dominant": "UCB95(Delta_CODE)<0 AND LCB95(Acc_F-1/48)>0",
+      "otherwise": "TRACE_ORIGIN_UNRESOLVED"
+    }
+  },
+  "phase_3_cross_encoder": {
+    "encoders": ["Enc_1", "Enc_2", "Enc_3", "Enc_4"],
+    "generation": "Each encoder is independently generated from the precommitted seed namespace. W_i, Y_i, probes, graph, and environment remain fixed.",
+    "classifier": "The frozen original-signature classifier transfers directly; no refit or retuning is allowed.",
+    "gate": "LCB95(mean per-source Acc_cross across Enc_1..Enc_4 - 1/48) > 0"
+  },
+  "phase_4_random_code": {
+    "code": "Independent source-indexed unit vectors r_i in 128 dimensions, generated without W_i or Y_i.",
+    "classifier": "Same PCA-plus-ridge family and the same train/validation/test replicate split; fit and selection occur only on random-code train/validation states.",
+    "gate": "LCB95(Acc_random - 1/48) > 0",
+    "equivalence": {
+      "comparison": "Acc_source - Acc_random",
+      "margin": 0.1,
+      "interval": "90% paired source-level percentile bootstrap",
+      "rule": "GENERIC_CODE_EQUIVALENT only when the complete 90% CI lies inside [-0.10, +0.10]."
+    }
+  },
+  "phase_5_common_code": {
+    "drive": "A single r_common is used for every source and no source-dependent drive vector is permitted.",
+    "classifier": "Frozen original-signature classifier, evaluated only on held-out rows.",
+    "hard_stop": "STOP_INFORMATION_LEAKAGE if LCB95(Acc_common - 1/48) > 0."
+  },
+  "statistics": {
+    "independent_resampling_unit": "source identity",
+    "replicates_cells_windows_not_independent": true,
+    "bootstrap": {"samples": 4999, "confidence": 0.95, "type": "paired source-level percentile"},
+    "permutation": {"samples": 4999, "plus_one_correction": true},
+    "chance_accuracy": 0.020833333333333332,
+    "ratio_gates": false
+  },
+  "hard_stops": [
+    "STOP_PROVENANCE_OR_SPEC_MISMATCH",
+    "STOP_INFORMATION_LEAKAGE",
+    "STOP_NUMERICAL_INVALIDITY"
+  ]
+}

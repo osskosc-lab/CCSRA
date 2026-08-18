@@ -1,0 +1,15 @@
+{
+  "source_indexed_codes": {
+    "generator": "numpy.random.default_rng(numpy.random.SeedSequence([namespace, source_index]))",
+    "namespace": 45200,
+    "dimension": 128,
+    "normalization": "Each r_i is L2-normalized to match ||s_i|| = 1."
+  },
+  "common_code": {
+    "generator": "numpy.random.default_rng(numpy.random.SeedSequence(seed_sequence))",
+    "seed_sequence": [45201, 0],
+    "dimension": 128,
+    "normalization": "r_common is L2-normalized."
+  },
+  "independence_rule": "These namespaces are disjoint from environment-noise namespace 44000 and do not consume W_i, Y_i, graph, probe, or encoder random streams."
+}

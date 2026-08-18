@@ -1,0 +1,109 @@
+{
+  "validator": "independent source-level bootstrap and permutation replay",
+  "status": "PASS",
+  "checks": {
+    "phase1_pair_count": true,
+    "phase1_bootstrap_values_recomputed": true,
+    "phase1_permutation_values_recomputed": true,
+    "phase1_summary_recomputed": true,
+    "phase1_permutation_summary_recomputed": true,
+    "phase2_heldout_rows_only": true,
+    "phase2_function_and_code_labels_distinct": true,
+    "phase2_bootstrap_values_recomputed": true,
+    "phase2_summary_recomputed": true,
+    "phase3_expected_encoder_set": true,
+    "phase3_bootstrap_values_recomputed": true,
+    "phase3_summary_recomputed": true,
+    "phase4_bootstrap_values_recomputed": true,
+    "phase4_summary_recomputed": true,
+    "phase5_expected_conditions": true,
+    "phase5_bootstrap_values_recomputed": true,
+    "phase5_summary_recomputed": true,
+    "expected_environment_state_cells": true,
+    "all_environment_state_values_finite": true,
+    "common_state_identical_across_sources": true,
+    "null_state_identical_across_sources": true
+  },
+  "recomputed": {
+    "phase1": {
+      "rsa_signature": {
+        "estimate": 0.336066614225835,
+        "lcb95": 0.2813878160744401,
+        "ucb95": 0.473618057543383
+      },
+      "rsa_functional_frozen": {
+        "estimate": 0.0003044881391176192
+      },
+      "delta_rsa_signature_minus_functional": {
+        "estimate": 0.3357621260867174,
+        "lcb95": 0.1669777584570657,
+        "ucb95": 0.4533818547373274
+      }
+    },
+    "phase1_permutation_p": 0.0002,
+    "phase2": {
+      "delta_code": {
+        "estimate": 0.78125,
+        "lcb": 0.7135416666666666,
+        "ucb": 0.8489583333333334
+      },
+      "code_minus_chance": {
+        "estimate": 0.765625,
+        "lcb": 0.703125,
+        "ucb": 0.828125
+      },
+      "functional_minus_chance": {
+        "estimate": -0.015625,
+        "lcb": -0.020833333333333332,
+        "ucb": -0.005208333333333332
+      }
+    },
+    "phase3": {
+      "acc_cross": {
+        "estimate": 0.015625,
+        "lcb": 0.006510416666666667,
+        "ucb": 0.02734375
+      },
+      "acc_cross_minus_chance": {
+        "estimate": -0.005208333333333331,
+        "lcb": -0.014322916666666664,
+        "ucb": 0.006510416666666668
+      }
+    },
+    "phase4": {
+      "random": {
+        "estimate": 0.7708333333333334,
+        "lcb": 0.6979166666666666,
+        "ucb": 0.84375
+      },
+      "random_minus_chance": {
+        "estimate": 0.75,
+        "lcb": 0.6770833333333334,
+        "ucb": 0.8229166666666666
+      },
+      "source_minus_random_90": {
+        "estimate": 0.03125,
+        "lcb": -0.052083333333333336,
+        "ucb": 0.11979166666666667
+      }
+    },
+    "phase5": {
+      "common": {
+        "estimate": 0.020833333333333332,
+        "lcb": 0.0,
+        "ucb": 0.046875
+      },
+      "common_minus_chance": {
+        "estimate": 1.1564823173178713e-18,
+        "lcb": -0.020833333333333332,
+        "ucb": 0.02604166666666667
+      },
+      "null": {
+        "estimate": 0.020833333333333332,
+        "lcb": 0.0,
+        "ucb": 0.046875
+      }
+    }
+  },
+  "decision": "STOP_NUMERICAL_INVALIDITY"
+}
