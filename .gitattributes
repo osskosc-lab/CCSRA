@@ -3,6 +3,6 @@
 *.toml text eol=lf
 .gitignore text eol=lf
 .gitattributes text eol=lf
-*.json text eol=crlf
-*.csv text eol=crlf
-*.sha256 text eol=crlf
+*.json text eol=lf
+*.csv text eol=lf
+*.sha256 text eol=lf

@@ -1,0 +1,6 @@
+{
+  "algorithm": "numpy.random.Generator(PCG64).permutation until a true derangement",
+  "seed_sequence": [45001, 45],
+  "mapping": [24, 16, 0, 10, 23, 33, 29, 44, 30, 21, 40, 45, 22, 20, 2, 7, 27, 28, 47, 36, 1, 3, 32, 39, 4, 38, 42, 34, 15, 6, 14, 18, 25, 5, 41, 9, 12, 43, 11, 17, 8, 19, 26, 46, 13, 35, 31, 37],
+  "mapping_canonical_sha256": "9183d6dfe31a9faa4ab06c8c0ad8385cebdf21485fc78e1da37ad15d0adcb78e"
+}
