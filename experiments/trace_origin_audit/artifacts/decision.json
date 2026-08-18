@@ -1,0 +1,342 @@
+{
+  "experiment": "CCSRA v0.4.5-TRACE-ORIGIN-AUDIT",
+  "version": "0.4.5",
+  "commit_sha": "aad1a4e76fd53d6c9988f3019c56d038002add2c",
+  "execution_freeze_sha": "aad1a4e76fd53d6c9988f3019c56d038002add2c",
+  "code_sha256": "95342737b9e13e7d2b5504126c5b80eacc7774db2960ebbcb3498580f217b278",
+  "prereg_sha256": "5804858faabf36737623de04ca49ea62a34ae6984fb8f69f7f667b6ca55ee258",
+  "source_bank_sha256": "37a40d5845913c45d0506c4405e25459338f34018084fadec7876c56930fc5c8",
+  "encoder_sha256": "8f2d1a2661839ec3c690937d20e4ab839206a15ba9160f5057cd87abbbc3d738",
+  "derangement_sha256": "89661e4b846c0354ce7ad8d5bf0c0ea4d3044afa14e3ef5ef812de393719ab2b",
+  "chance_accuracy": 0.020833333333333332,
+  "gamma_sweep_performed": false,
+  "tau_sweep_performed": false,
+  "threshold_tuning_performed": false,
+  "window_switching_performed": false,
+  "functional_geometry_rescue_attempted": false,
+  "v043_canonical_functional_geometry": "FAIL remains unchanged: STOP_FINGERPRINT_NOT_GEOMETRIC",
+  "claim_level": "Synthetic representational-origin audit only; no physical, biological, identity, qualia, consciousness, soul, or reincarnation claim.",
+  "phase_status": {
+    "phase0": "PASS",
+    "phase1": "COMPLETE_DIAGNOSTIC",
+    "phase2": "TRACE_FOLLOWS_INJECTED_CODE",
+    "phase3": "NO_EVIDENCE_FOR_CROSS_ENCODER_INVARIANCE",
+    "phase4": "GENERIC_CODE_RETENTION",
+    "phase5": "PASS_COMMON_CODE_NEGATIVE_CONTROL"
+  },
+  "primary_delta_code": 0.78125,
+  "primary_delta_code_ci95": [
+    0.7135416666666666,
+    0.8489583333333334
+  ],
+  "acc_functional_source": {
+    "estimate": 0.005208333333333333,
+    "lcb95": 0.0,
+    "ucb95": 0.015625,
+    "bootstrap_samples": 4999,
+    "confidence": 0.95
+  },
+  "acc_code_donor": {
+    "estimate": 0.7864583333333334,
+    "lcb95": 0.7239583333333334,
+    "ucb95": 0.8489583333333334,
+    "bootstrap_samples": 4999,
+    "confidence": 0.95
+  },
+  "acc_cross_encoder": {
+    "estimate": 0.015625,
+    "lcb95": 0.006510416666666667,
+    "ucb95": 0.02734375,
+    "bootstrap_samples": 4999,
+    "confidence": 0.95
+  },
+  "acc_random_code": {
+    "estimate": 0.7708333333333334,
+    "lcb95": 0.6979166666666666,
+    "ucb95": 0.84375,
+    "bootstrap_samples": 4999,
+    "confidence": 0.95
+  },
+  "acc_common_code": {
+    "estimate": 0.020833333333333332,
+    "lcb95": 0.0,
+    "ucb95": 0.046875,
+    "bootstrap_samples": 4999,
+    "confidence": 0.95
+  },
+  "permutation_results": {
+    "phase1_signature_rsa": {
+      "observed_rsa_signature": 0.336066614225835,
+      "permutations": 4999,
+      "null_mean": 0.0006786693100211028,
+      "p_one_sided": 0.0002,
+      "values_sha256": "bfb461fc3523d896eb5980cae2d96661fe90839f721bbddb0ad0082c0778591d",
+      "plus_one_correction": true
+    }
+  },
+  "equivalence_results": {
+    "margin": 0.1,
+    "confidence": 0.9,
+    "estimate": 0.03125,
+    "lcb90": -0.052083333333333336,
+    "ucb90": 0.11979166666666667,
+    "generic_code_equivalent": false
+  },
+  "hard_stop_triggered": true,
+  "hard_stop_reason": {
+    "rule": "deterministic replay failure",
+    "failed_check": "deterministic_code_swap_replay",
+    "required_comparison": "np.array_equal(recomputed_code_swap_state, saved_code_swap_state)",
+    "observed": {
+      "exact_equal": false,
+      "max_absolute_difference": 4.163336342344337e-17,
+      "differing_coordinates": 31,
+      "allclose_atol_1e-12": true
+    },
+    "action": "No tolerance relaxation, code modification, or rerun was performed under v0.4.5."
+  },
+  "final_decision": "STOP_NUMERICAL_INVALIDITY",
+  "secondary_labels": [],
+  "phase_summaries": {
+    "phase1": {
+      "phase": "Phase 1",
+      "new_simulation_required": false,
+      "rsa": {
+        "rsa_signature": {
+          "estimate": 0.336066614225835,
+          "lcb95": 0.2813878160744401,
+          "ucb95": 0.473618057543383
+        },
+        "rsa_functional_frozen": {
+          "estimate": 0.0003044881391176192
+        },
+        "delta_rsa_signature_minus_functional": {
+          "estimate": 0.3357621260867174,
+          "lcb95": 0.1669777584570657,
+          "ucb95": 0.4533818547373274
+        },
+        "bootstrap_samples": 4999,
+        "resampling_unit": "source identity"
+      },
+      "permutation": {
+        "observed_rsa_signature": 0.336066614225835,
+        "permutations": 4999,
+        "null_mean": 0.0006786693100211028,
+        "p_one_sided": 0.0002,
+        "values_sha256": "bfb461fc3523d896eb5980cae2d96661fe90839f721bbddb0ad0082c0778591d",
+        "plus_one_correction": true
+      },
+      "gates": {
+        "O1a_signature_rsa_positive": true,
+        "O1b_signature_minus_functional_positive": true
+      },
+      "functional_geometry_rule": "RSA_func is the frozen v0.4.3 canonical value; no alternative functional metric was calculated."
+    },
+    "phase2": {
+      "phase": "Phase 2",
+      "primary_gate": "O2_CODE_ORIGIN",
+      "acc_functional_source": {
+        "estimate": 0.005208333333333333,
+        "lcb95": 0.0,
+        "ucb95": 0.015625,
+        "bootstrap_samples": 4999,
+        "confidence": 0.95
+      },
+      "acc_code_donor": {
+        "estimate": 0.7864583333333334,
+        "lcb95": 0.7239583333333334,
+        "ucb95": 0.8489583333333334,
+        "bootstrap_samples": 4999,
+        "confidence": 0.95
+      },
+      "delta_code": {
+        "estimate": 0.78125,
+        "lcb95": 0.7135416666666666,
+        "ucb95": 0.8489583333333334,
+        "bootstrap_samples": 4999,
+        "confidence": 0.95
+      },
+      "acc_code_donor_minus_chance": {
+        "estimate": 0.765625,
+        "lcb95": 0.703125,
+        "ucb95": 0.828125,
+        "bootstrap_samples": 4999,
+        "confidence": 0.95
+      },
+      "acc_functional_source_minus_chance": {
+        "estimate": -0.015625,
+        "lcb95": -0.020833333333333332,
+        "ucb95": -0.005208333333333332,
+        "bootstrap_samples": 4999,
+        "confidence": 0.95
+      },
+      "intermediate_label": "TRACE_FOLLOWS_INJECTED_CODE",
+      "code_dominant": true,
+      "function_dominant": false,
+      "resampling_unit": "source identity",
+      "held_out_replicates_only": [
+        8,
+        9,
+        10,
+        11
+      ]
+    },
+    "phase3": {
+      "phase": "Phase 3",
+      "acc_cross_encoder": {
+        "estimate": 0.015625,
+        "lcb95": 0.006510416666666667,
+        "ucb95": 0.02734375,
+        "bootstrap_samples": 4999,
+        "confidence": 0.95
+      },
+      "acc_cross_encoder_minus_chance": {
+        "estimate": -0.005208333333333331,
+        "lcb95": -0.014322916666666664,
+        "ucb95": 0.006510416666666668,
+        "bootstrap_samples": 4999,
+        "confidence": 0.95
+      },
+      "per_encoder": {
+        "Enc_1": {
+          "acc_cross": {
+            "estimate": 0.010416666666666666,
+            "lcb95": 0.0,
+            "ucb95": 0.026041666666666668,
+            "bootstrap_samples": 4999,
+            "confidence": 0.95
+          },
+          "acc_cross_minus_chance": {
+            "estimate": -0.010416666666666664,
+            "lcb95": -0.020833333333333332,
+            "ucb95": 0.005208333333333333,
+            "bootstrap_samples": 4999,
+            "confidence": 0.95
+          }
+        },
+        "Enc_2": {
+          "acc_cross": {
+            "estimate": 0.015625,
+            "lcb95": 0.0,
+            "ucb95": 0.036458333333333336,
+            "bootstrap_samples": 4999,
+            "confidence": 0.95
+          },
+          "acc_cross_minus_chance": {
+            "estimate": -0.005208333333333333,
+            "lcb95": -0.020833333333333332,
+            "ucb95": 0.015624999999999995,
+            "bootstrap_samples": 4999,
+            "confidence": 0.95
+          }
+        },
+        "Enc_3": {
+          "acc_cross": {
+            "estimate": 0.020833333333333332,
+            "lcb95": 0.0,
+            "ucb95": 0.046875,
+            "bootstrap_samples": 4999,
+            "confidence": 0.95
+          },
+          "acc_cross_minus_chance": {
+            "estimate": 1.1564823173178713e-18,
+            "lcb95": -0.020833333333333332,
+            "ucb95": 0.026041666666666668,
+            "bootstrap_samples": 4999,
+            "confidence": 0.95
+          }
+        },
+        "Enc_4": {
+          "acc_cross": {
+            "estimate": 0.015625,
+            "lcb95": 0.0,
+            "ucb95": 0.041666666666666664,
+            "bootstrap_samples": 4999,
+            "confidence": 0.95
+          },
+          "acc_cross_minus_chance": {
+            "estimate": -0.005208333333333332,
+            "lcb95": -0.020833333333333332,
+            "ucb95": 0.020833333333333332,
+            "bootstrap_samples": 4999,
+            "confidence": 0.95
+          }
+        }
+      },
+      "evidence_for_encoder_invariance": false,
+      "otherwise_label": "NO_EVIDENCE_FOR_CROSS_ENCODER_INVARIANCE",
+      "resampling_unit": "source identity after averaging the four encoders within source",
+      "classifier_refit": false
+    },
+    "phase4": {
+      "phase": "Phase 4",
+      "selected_alpha": 0.1,
+      "acc_source_signature_frozen": {
+        "estimate": 0.8020833333333334,
+        "lcb95": 0.7239583333333334,
+        "ucb95": 0.875,
+        "bootstrap_samples": 4999,
+        "confidence": 0.95
+      },
+      "acc_random_code": {
+        "estimate": 0.7708333333333334,
+        "lcb95": 0.6979166666666666,
+        "ucb95": 0.84375,
+        "bootstrap_samples": 4999,
+        "confidence": 0.95
+      },
+      "acc_random_code_minus_chance": {
+        "estimate": 0.75,
+        "lcb95": 0.6770833333333334,
+        "ucb95": 0.8229166666666666,
+        "bootstrap_samples": 4999,
+        "confidence": 0.95
+      },
+      "source_minus_random_ci95": {
+        "estimate": 0.03125,
+        "lcb95": -0.07291666666666667,
+        "ucb95": 0.13541666666666666,
+        "bootstrap_samples": 4999,
+        "confidence": 0.95
+      },
+      "equivalence": {
+        "margin": 0.1,
+        "confidence": 0.9,
+        "estimate": 0.03125,
+        "lcb90": -0.052083333333333336,
+        "ucb90": 0.11979166666666667,
+        "generic_code_equivalent": false
+      },
+      "generic_code_retention": true,
+      "source_signature_clearly_exceeds_random": false,
+      "resampling_unit": "source identity"
+    },
+    "phase5": {
+      "phase": "Phase 5",
+      "acc_common_code": {
+        "estimate": 0.020833333333333332,
+        "lcb95": 0.0,
+        "ucb95": 0.046875,
+        "bootstrap_samples": 4999,
+        "confidence": 0.95
+      },
+      "acc_common_code_minus_chance": {
+        "estimate": 1.1564823173178713e-18,
+        "lcb95": -0.020833333333333332,
+        "ucb95": 0.02604166666666667,
+        "bootstrap_samples": 4999,
+        "confidence": 0.95
+      },
+      "acc_null": {
+        "estimate": 0.020833333333333332,
+        "lcb95": 0.0,
+        "ucb95": 0.046875,
+        "bootstrap_samples": 4999,
+        "confidence": 0.95
+      },
+      "hard_stop_information_leakage": false,
+      "resampling_unit": "source identity",
+      "common_code_input_has_no_source_dependent_vector": true
+    }
+  }
+}

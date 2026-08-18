@@ -1,0 +1,43 @@
+{
+  "phase": "Phase 4",
+  "selected_alpha": 0.1,
+  "acc_source_signature_frozen": {
+    "estimate": 0.8020833333333334,
+    "lcb95": 0.7239583333333334,
+    "ucb95": 0.875,
+    "bootstrap_samples": 4999,
+    "confidence": 0.95
+  },
+  "acc_random_code": {
+    "estimate": 0.7708333333333334,
+    "lcb95": 0.6979166666666666,
+    "ucb95": 0.84375,
+    "bootstrap_samples": 4999,
+    "confidence": 0.95
+  },
+  "acc_random_code_minus_chance": {
+    "estimate": 0.75,
+    "lcb95": 0.6770833333333334,
+    "ucb95": 0.8229166666666666,
+    "bootstrap_samples": 4999,
+    "confidence": 0.95
+  },
+  "source_minus_random_ci95": {
+    "estimate": 0.03125,
+    "lcb95": -0.07291666666666667,
+    "ucb95": 0.13541666666666666,
+    "bootstrap_samples": 4999,
+    "confidence": 0.95
+  },
+  "equivalence": {
+    "margin": 0.1,
+    "confidence": 0.9,
+    "estimate": 0.03125,
+    "lcb90": -0.052083333333333336,
+    "ucb90": 0.11979166666666667,
+    "generic_code_equivalent": false
+  },
+  "generic_code_retention": true,
+  "source_signature_clearly_exceeds_random": false,
+  "resampling_unit": "source identity"
+}

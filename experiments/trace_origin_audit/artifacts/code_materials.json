@@ -1,0 +1,14 @@
+{
+  "encoder_hashes": [
+    "15c959cbaef874a5f0db62ed40b13e30c6c62a0a39481df26d8cb567bb01c765",
+    "6eb24fc467b0751324f62b3986c937b5fbb792cfdf9b6b8eeea0f61730548eb9",
+    "669456021998d66e495c45ecd46d98b1b5b4a23fe38a7b5fe137cbbe21998c90",
+    "0234e81d20f624e5b61a4b0f328dba6808da9c22700a6af659b6e68108e1c96d"
+  ],
+  "checks": {
+    "encoders_independent": true,
+    "cross_signatures_unit_normalized": true,
+    "random_codes_unit_normalized": true,
+    "random_code_namespace_disjoint_from_noise": true
+  }
+}

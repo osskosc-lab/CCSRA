@@ -1,0 +1,35 @@
+{
+  "classifier_family": "PCA trained on original intact train states + multi-output ridge classifier",
+  "source_condition": "frozen_v0.4.4_original_signature_only",
+  "train_replicates": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5
+  ],
+  "validation_replicates": [
+    6,
+    7
+  ],
+  "held_out_replicates": [
+    8,
+    9,
+    10,
+    11
+  ],
+  "selected_alpha": 10.0,
+  "test_used_for_selection": false,
+  "prediction_input": "environmental coordinates only",
+  "prediction_prohibited_inputs": [
+    "functional source label",
+    "code donor label",
+    "W_i",
+    "Y_i",
+    "signature vector",
+    "encoder ID",
+    "arm label"
+  ],
+  "source_accuracy_estimate": 0.8020833333333334
+}

@@ -1,0 +1,34 @@
+{
+  "phase": "Phase 1",
+  "new_simulation_required": false,
+  "rsa": {
+    "rsa_signature": {
+      "estimate": 0.336066614225835,
+      "lcb95": 0.2813878160744401,
+      "ucb95": 0.473618057543383
+    },
+    "rsa_functional_frozen": {
+      "estimate": 0.0003044881391176192
+    },
+    "delta_rsa_signature_minus_functional": {
+      "estimate": 0.3357621260867174,
+      "lcb95": 0.1669777584570657,
+      "ucb95": 0.4533818547373274
+    },
+    "bootstrap_samples": 4999,
+    "resampling_unit": "source identity"
+  },
+  "permutation": {
+    "observed_rsa_signature": 0.336066614225835,
+    "permutations": 4999,
+    "null_mean": 0.0006786693100211028,
+    "p_one_sided": 0.0002,
+    "values_sha256": "bfb461fc3523d896eb5980cae2d96661fe90839f721bbddb0ad0082c0778591d",
+    "plus_one_correction": true
+  },
+  "gates": {
+    "O1a_signature_rsa_positive": true,
+    "O1b_signature_minus_functional_positive": true
+  },
+  "functional_geometry_rule": "RSA_func is the frozen v0.4.3 canonical value; no alternative functional metric was calculated."
+}

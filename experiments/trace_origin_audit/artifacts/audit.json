@@ -1,0 +1,35 @@
+{
+  "validator": "implementation and structural audit; statistics are independently replayed in independent_validation.json",
+  "status": "FAIL",
+  "checks": {
+    "source_bank_finite": true,
+    "true_derangement": true,
+    "functional_and_code_labels_separate": true,
+    "code_swap_rows_heldout_only": true,
+    "code_swap_expected_cells": true,
+    "cross_encoder_expected_cells": true,
+    "random_code_expected_cells": true,
+    "common_and_null_expected_cells": true,
+    "all_prediction_values_valid": true,
+    "all_environment_states_finite": true,
+    "code_swap_preserves_W_and_Y": true,
+    "only_code_signature_changes_under_swap": true,
+    "environment_receives_no_source_label": true,
+    "classifier_receives_no_label_or_encoder_input": true,
+    "encoder_seeds_independent": true,
+    "random_code_seeds_independent": true,
+    "common_code_has_no_source_dependent_state": true,
+    "null_has_no_source_dependent_state": true,
+    "deterministic_code_swap_replay": false,
+    "batch_matches_frozen_scalar_equation": true,
+    "scalar_replays_v044_original_cell": true
+  },
+  "independent_validation": "PASS",
+  "failure_detail": {
+    "failed_check": "deterministic_code_swap_replay",
+    "saved_vs_recomputed_max_absolute_difference": 4.163336342344337e-17,
+    "differing_coordinates": 31,
+    "allclose_atol_1e-12": true,
+    "interpretation": "The preregistered implementation check required exact array equality. Because it failed, the hard-stop rule applies even though the difference is at floating-point round-off scale."
+  }
+}
